@@ -46,21 +46,23 @@
    Fonts: Plus Jakarta Sans (display/headings) + DM Sans (body/UI)
    ══════════════════════════════════════════════════ */
 :root {
-  --bg:      #f5f6fa;
+  --bg:      #f4f3fa;
   --white:   #ffffff;
-  --violet:  #4c35de;
-  --violet-d:#3728b8;
-  --violet-l:#ede9ff;
-  --orange:  #f97316;
-  --orange-d:#ea6c0a;
-  --coal:    #0d0e14;
-  --ink:     #1c1e2a;
-  --slate:   #64748b;
-  --mist:    #f1f4fb;
-  --border:  #e2e8f0;
+  --violet:  #2d1b69;
+  --violet-d:#1f1250;
+  --violet-l:#ece8ff;
+  --violet-m:#6c4fc5;
+  --orange:  #e84545;
+  --orange-d:#c73535;
+  --orange-l:#ffeaea;
+  --coal:    #0a0b10;
+  --ink:     #161829;
+  --slate:   #5a6478;
+  --mist:    #f0eef8;
+  --border:  #ddd9f0;
   --lime:    #22c55e;
   --amber:   #f59e0b;
-  --shadow:  0 4px 24px rgba(76,53,222,.1);
+  --shadow:  0 4px 24px rgba(45,27,105,.12);
 }
 
 *,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
@@ -88,7 +90,7 @@ img { display:block; }
   position:fixed;
   width:320px;height:320px;
   border-radius:50%;
-  background:radial-gradient(circle,rgba(76,53,222,.06) 0%,transparent 70%);
+  background:radial-gradient(circle,rgba(45,27,105,.08) 0%,transparent 70%);
   pointer-events:none;
   z-index:0;
   transform:translate(-50%,-50%);
@@ -97,12 +99,12 @@ img { display:block; }
 
 /* ── TOPBAR ── */
 .topbar {
-  background:var(--violet);
+  background:linear-gradient(90deg,#1a0d42,var(--violet),#4a1a8a);
   text-align:center;
   padding:.52rem 1rem;
   font-family:'DM Mono',monospace;
-  font-size:.6rem;
-  letter-spacing:.1em;
+  font-size:.65rem;
+  letter-spacing:.08em;
   font-weight:500;
   color:rgba(255,255,255,.85);
   position:sticky;top:0;z-index:900;
@@ -126,7 +128,7 @@ nav {
   box-shadow:0 2px 20px rgba(0,0,0,.06);
   transition:box-shadow .3s;
 }
-nav.scrolled { box-shadow:0 4px 32px rgba(0,0,0,.1); }
+nav.scrolled { box-shadow:0 4px 32px rgba(45,27,105,.1); }
 
 .nav-logo {
   font-family:'Plus Jakarta Sans',sans-serif;
@@ -145,7 +147,7 @@ nav.scrolled { box-shadow:0 4px 32px rgba(0,0,0,.1); }
   background:var(--violet);
   display:flex;align-items:center;justify-content:center;
   flex-shrink:0;
-  box-shadow:0 3px 10px rgba(76,53,222,.35);
+  box-shadow:0 3px 10px rgba(45,27,105,.35);
 }
 .nav-logo-words { display:flex;flex-direction:column;line-height:1; }
 .nav-logo-top {
@@ -191,27 +193,28 @@ nav.scrolled { box-shadow:0 4px 32px rgba(0,0,0,.1); }
   transition:background .2s, transform .15s, box-shadow .2s;
   display:flex;align-items:center;gap:.4rem;
 }
-.nav-cta:hover { background:var(--violet-d); transform:translateY(-1px); box-shadow:0 4px 16px rgba(76,53,222,.35); }
+.nav-cta:hover { background:var(--violet-d); transform:translateY(-1px); box-shadow:0 4px 16px rgba(45,27,105,.35); }
 
 /* ── HERO ── */
 .hero {
-  min-height:90vh;
-  background:linear-gradient(140deg,#1a0e6b 0%,var(--violet) 55%,#6d28d9 100%);
+  min-height:0;
+  background:linear-gradient(140deg,#080614 0%,var(--violet) 55%,#4a1a8a 100%);
   position:relative;
   display:grid;
   grid-template-columns:1fr 1fr;
   align-items:center;
   overflow:hidden;
-  padding:7rem 2.5rem 5rem;
+  padding:5rem 2.5rem 4rem;
   gap:3rem;
 }
 /* Dot grid texture */
 .hero::before {
   content:'';
   position:absolute;inset:0;
-  background-image:radial-gradient(circle,rgba(255,255,255,.07) 1px,transparent 1px);
+  background-image:radial-gradient(circle,rgba(255,255,255,.09) 1px,transparent 1px);
   background-size:32px 32px;
   pointer-events:none;
+  z-index:1;
 }
 /* Light orb */
 .hero::after {
@@ -220,10 +223,10 @@ nav.scrolled { box-shadow:0 4px 32px rgba(0,0,0,.1); }
   bottom:-20%;right:-5%;
   width:600px;height:600px;
   border-radius:50%;
-  background:radial-gradient(circle,rgba(249,115,22,.22) 0%,transparent 65%);
+  background:radial-gradient(circle,rgba(232,69,69,.22) 0%,transparent 65%);
   pointer-events:none;
 }
-.hero-left { position:relative; z-index:2; }
+.hero-left { position:relative; z-index:3; }
 .hero-tag {
   display:inline-flex;align-items:center;gap:.5rem;
   background:rgba(255,255,255,.12);
@@ -234,7 +237,7 @@ nav.scrolled { box-shadow:0 4px 32px rgba(0,0,0,.1); }
   font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;
   color:rgba(255,255,255,.8);
   margin-bottom:1.4rem;
-  animation:fadeUp .6s .1s both;
+  animation:fadeUp .4s .05s both;
 }
 .hero-tag::before { content:'●';font-size:.45rem;color:var(--lime);animation:blink 1.4s infinite; }
 @keyframes blink { 0%,100%{opacity:1}50%{opacity:.25} }
@@ -247,12 +250,12 @@ nav.scrolled { box-shadow:0 4px 32px rgba(0,0,0,.1); }
   letter-spacing:-.035em;
   color:#fff;
   margin-bottom:1.2rem;
-  animation:fadeUp .6s .2s both;
+  animation:fadeUp .4s .1s both;
 }
 .hero-h1 em {
   display:block;
   font-style:normal;
-  background:linear-gradient(90deg,#fbbf24,var(--orange),#fb923c);
+  background:linear-gradient(90deg,#ffb347,var(--orange),#ff6b6b);
   -webkit-background-clip:text;
   -webkit-text-fill-color:transparent;
   background-clip:text;
@@ -265,11 +268,11 @@ nav.scrolled { box-shadow:0 4px 32px rgba(0,0,0,.1); }
   max-width:420px;
   margin-bottom:2rem;
   font-weight:400;
-  animation:fadeUp .6s .35s both;
+  animation:fadeUp .4s .15s both;
 }
 .hero-actions {
   display:flex;gap:.85rem;flex-wrap:wrap;margin-bottom:2.5rem;
-  animation:fadeUp .6s .45s both;
+  animation:fadeUp .4s .2s both;
 }
 .btn-orange {
   background:var(--orange);
@@ -279,7 +282,7 @@ nav.scrolled { box-shadow:0 4px 32px rgba(0,0,0,.1); }
   cursor:pointer;transition:background .2s,transform .15s,box-shadow .2s;
   display:inline-flex;align-items:center;gap:.5rem;
 }
-.btn-orange:hover { background:var(--orange-d);transform:translateY(-2px);box-shadow:0 8px 24px rgba(249,115,22,.4); }
+.btn-orange:hover { background:var(--orange-d);transform:translateY(-2px);box-shadow:0 8px 24px rgba(232,69,69,.4); }
 .btn-ghost-w {
   border:2px solid rgba(255,255,255,.25);
   color:rgba(255,255,255,.85);background:transparent;
@@ -290,53 +293,53 @@ nav.scrolled { box-shadow:0 4px 32px rgba(0,0,0,.1); }
 }
 .btn-ghost-w:hover { border-color:#fff;color:#fff;background:rgba(255,255,255,.08); }
 
-.hero-trust { display:flex;gap:1.2rem;flex-wrap:wrap;animation:fadeUp .6s .55s both; }
+.hero-trust { display:flex;gap:1.2rem;flex-wrap:wrap;animation:fadeUp .4s .25s both; }
 .trust-pill { display:flex;align-items:center;gap:.4rem;font-size:.72rem;color:rgba(255,255,255,.5); }
 .trust-pill .dot { width:6px;height:6px;border-radius:50%;background:var(--lime);flex-shrink:0; }
 
 /* Hero right — price cards */
 .hero-right {
-  position:relative;z-index:2;
-  display:flex;flex-direction:column;gap:.85rem;
-  animation:fadeUp .6s .3s both;
+  position:relative;z-index:3;
+  display:flex;flex-direction:column;gap:.6rem;
+  animation:fadeUp .4s .12s both;
 }
 .price-card {
   background:rgba(255,255,255,.08);
   border:1px solid rgba(255,255,255,.14);
   border-radius:14px;
-  padding:1rem 1.3rem;
-  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.85rem 1.1rem;
+  display:flex;align-items:center;justify-content:space-between;gap:.85rem;
   transition:border-color .25s,background .25s,transform .25s;
   cursor:pointer;
   backdrop-filter:blur(16px);
 }
-.price-card:hover { border-color:rgba(249,115,22,.6);background:rgba(249,115,22,.08);transform:translateX(-4px); }
-.price-card.featured { border-color:var(--orange);background:rgba(249,115,22,.12); }
+.price-card:hover { border-color:rgba(232,69,69,.6);background:rgba(232,69,69,.08);transform:translateX(-4px); }
+.price-card.featured { border-color:var(--orange);background:rgba(232,69,69,.12); }
 .pc-icon { font-size:2rem;flex-shrink:0; }
 .pc-info { flex:1; }
 .pc-car { font-family:'Plus Jakarta Sans',sans-serif;font-size:1.05rem;font-weight:700;color:#fff;letter-spacing:-.01em; }
 .pc-tags { display:flex;gap:.35rem;flex-wrap:wrap;margin-top:.3rem; }
-.pc-tag { font-size:.56rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;padding:.18rem .5rem;border-radius:4px;background:rgba(255,255,255,.1);color:rgba(255,255,255,.55); }
+.pc-tag { font-size:.6rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:.2rem .55rem;border-radius:4px;background:rgba(255,255,255,.12);color:rgba(255,255,255,.65); }
 .pc-price { text-align:right;flex-shrink:0; }
 .pc-from { font-size:.58rem;color:rgba(255,255,255,.4);letter-spacing:.06em;text-transform:uppercase; }
-.pc-amount { font-family:'Plus Jakarta Sans',sans-serif;font-size:1.55rem;font-weight:800;color:#fbbf24;line-height:1; }
+.pc-amount { font-family:'Plus Jakarta Sans',sans-serif;font-size:1.55rem;font-weight:800;color:#ffb88a;line-height:1; }
 .pc-per { font-size:.6rem;color:rgba(255,255,255,.4); }
 .pc-badge { font-size:.56rem;background:var(--lime);color:#fff;padding:.15rem .45rem;border-radius:4px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin-top:.25rem;display:inline-block; }
 
 /* ── SECTION HELPERS ── */
-.sec { padding:5.5rem 2.5rem; }
+.sec { padding:4rem 2.5rem; max-width:100%; }
 .sec-white { background:var(--white); }
 .sec-light { background:var(--mist); }
 .sec-violet { background:var(--violet); color:#fff; }
-.sec-coal { background:var(--coal); color:#fff; }
-.sec-dark { background:var(--ink); color:#fff; }
+.sec-coal { background:#10111a; color:#fff; }
+.sec-dark { background:#181929; color:#fff; }
 
 .section-label,.sec-label {
   font-family:'DM Mono',monospace;
-  font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;
-  color:var(--violet);margin-bottom:.65rem;display:block;font-weight:600;
+  font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--violet);margin-bottom:.5rem;display:block;font-weight:700;
 }
-.sec-violet .sec-label,.sec-coal .sec-label,.sec-dark .sec-label { color:rgba(255,255,255,.5); }
+.sec-violet .sec-label,.sec-coal .sec-label,.sec-dark .sec-label { color:rgba(255,200,120,.7); }
 
 .sec-title {
   font-family:'Plus Jakarta Sans',sans-serif;
@@ -348,7 +351,7 @@ nav.scrolled { box-shadow:0 4px 32px rgba(0,0,0,.1); }
   margin-bottom:.6rem;
 }
 .sec-title.on-dark { color:#fff; }
-.sec-sub { font-size:.9rem;line-height:1.72;color:var(--slate);max-width:560px;margin-bottom:2.5rem;font-weight:400; }
+.sec-sub { font-size:.9rem;line-height:1.72;color:var(--slate);max-width:560px;margin-bottom:1.5rem;font-weight:400; }
 .sec-sub.on-dark { color:rgba(255,255,255,.55); }
 .mx { max-width:1280px;margin:0 auto; }
 
@@ -366,16 +369,16 @@ nav.scrolled { box-shadow:0 4px 32px rgba(0,0,0,.1); }
   cursor:pointer;transition:all .2s;
 }
 .veh-tab:hover { border-color:var(--violet);color:var(--violet); }
-.veh-tab.active { background:var(--violet);border-color:var(--violet);color:#fff;box-shadow:0 4px 14px rgba(76,53,222,.3); }
+.veh-tab.active { background:var(--violet);border-color:var(--violet);color:#fff;box-shadow:0 4px 14px rgba(45,27,105,.3); }
 
 /* ── FLEET GRID ── */
-.fleet-grid { display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.25rem; }
+.fleet-grid { display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem; }
 .fleet-card {
   background:var(--white);
   border:1.5px solid var(--border);
   border-radius:16px;
-  padding:1.75rem;
-  display:flex;flex-direction:column;gap:.85rem;
+  padding:1.4rem;
+  display:flex;flex-direction:column;gap:.7rem;
   transition:border-color .25s,box-shadow .25s,transform .25s;
   cursor:pointer;position:relative;overflow:hidden;
 }
@@ -386,11 +389,11 @@ nav.scrolled { box-shadow:0 4px 32px rgba(0,0,0,.1); }
   transition:transform .35s cubic-bezier(.34,1.56,.64,1);
 }
 .fleet-card:hover::before { transform:scaleX(1); }
-.fleet-card:hover { border-color:var(--violet);box-shadow:0 12px 40px rgba(76,53,222,.12);transform:translateY(-5px); }
+.fleet-card:hover { border-color:var(--violet);box-shadow:0 12px 40px rgba(45,27,105,.12);transform:translateY(-5px); }
 .fleet-img { font-size:3.2rem;line-height:1; }
 .fleet-name { font-family:'Plus Jakarta Sans',sans-serif;font-size:1.3rem;font-weight:800;letter-spacing:-.02em;color:var(--coal); }
 .fleet-specs { display:flex;gap:.4rem;flex-wrap:wrap; }
-.spec { font-size:.6rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;padding:.2rem .55rem;border-radius:4px;background:var(--mist);color:var(--slate);border:1px solid var(--border); }
+.spec { font-size:.65rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:.22rem .6rem;border-radius:4px;background:var(--mist);color:var(--slate);border:1px solid var(--border); }
 .fleet-price-row { display:flex;align-items:baseline;gap:.4rem; }
 .fp-from { font-size:.62rem;color:var(--slate);text-transform:uppercase;letter-spacing:.06em; }
 .fp-amount { font-family:'Plus Jakarta Sans',sans-serif;font-size:1.9rem;font-weight:800;color:var(--violet);line-height:1; }
@@ -414,7 +417,7 @@ nav.scrolled { box-shadow:0 4px 32px rgba(0,0,0,.1); }
   background:var(--mist);
 }
 .price-table td { padding:.85rem 1.25rem;border-bottom:1px solid var(--border);color:var(--coal); }
-.price-table tr:hover td { background:rgba(76,53,222,.03); }
+.price-table tr:hover td { background:rgba(45,27,105,.04); }
 .price-table tr td:last-child { font-family:'Plus Jakarta Sans',sans-serif;font-size:1.05rem;font-weight:700;color:var(--violet); }
 .badge-popular { background:var(--orange);color:#fff;font-size:.52rem;font-weight:800;padding:.15rem .45rem;border-radius:4px;letter-spacing:.05em;text-transform:uppercase;margin-left:.4rem; }
 
@@ -422,19 +425,19 @@ nav.scrolled { box-shadow:0 4px 32px rgba(0,0,0,.1); }
 .routes-grid { display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem; }
 .route-card {
   background:var(--white);border:1.5px solid var(--border);border-radius:14px;
-  padding:1.3rem;transition:border-color .22s,box-shadow .22s,transform .22s;
+  padding:1rem;transition:border-color .22s,box-shadow .22s,transform .22s;
 }
-.route-card:hover { border-color:var(--violet);box-shadow:0 8px 28px rgba(76,53,222,.12);transform:translateY(-3px); }
+.route-card:hover { border-color:var(--violet);box-shadow:0 8px 28px rgba(45,27,105,.12);transform:translateY(-3px); }
 .route-from-to { font-family:'Plus Jakarta Sans',sans-serif;font-size:1.1rem;font-weight:800;letter-spacing:-.01em;margin-bottom:.45rem;color:var(--coal); }
 .route-arrow { color:var(--violet);margin:0 .3rem; }
-.route-meta { font-size:.72rem;color:var(--slate);margin-bottom:.75rem; }
+.route-meta { font-size:.75rem;color:var(--slate);margin-bottom:.6rem; }
 .route-price { font-family:'Plus Jakarta Sans',sans-serif;font-size:1.65rem;font-weight:800;color:var(--violet);line-height:1; }
-.route-price-label { font-size:.62rem;color:var(--slate);margin-top:.15rem; }
+.route-price-label { font-size:.68rem;color:var(--slate);margin-top:.15rem; }
 
 /* ── WHY / SERVICES ── */
-.why-grid { display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1.25rem; }
+.why-grid { display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1rem; }
 .why-item {
-  padding:1.5rem;
+  padding:1.2rem;
   border:1.5px solid var(--border);border-radius:14px;background:var(--white);
   transition:border-color .22s,box-shadow .22s,transform .22s;
   position:relative;overflow:hidden;
@@ -443,51 +446,51 @@ nav.scrolled { box-shadow:0 4px 32px rgba(0,0,0,.1); }
   content:'';position:absolute;bottom:0;left:0;right:0;height:3px;
   background:linear-gradient(90deg,var(--violet),var(--orange));
   transform:scaleX(0);transform-origin:left;
-  transition:transform .3s ease;
+  transition:transform .28s ease;
 }
 .why-item:hover::after { transform:scaleX(1); }
-.why-item:hover { border-color:var(--violet);box-shadow:0 8px 24px rgba(76,53,222,.1);transform:translateY(-3px); }
+.why-item:hover { border-color:var(--violet);box-shadow:0 8px 28px rgba(45,27,105,.12);transform:translateY(-3px); }
 .why-icon { font-size:1.7rem;margin-bottom:.85rem; }
 .why-title { font-family:'Plus Jakarta Sans',sans-serif;font-size:1.05rem;font-weight:800;color:var(--coal);margin-bottom:.4rem;letter-spacing:-.01em; }
-.why-desc { font-size:.78rem;color:var(--slate);line-height:1.68; }
+.why-desc { font-size:.82rem;color:var(--slate);line-height:1.65; }
 
 /* ── FAQ ── */
-.faq-item { border-bottom:1px solid var(--border); }
+.faq-item { border-bottom:1px solid rgba(255,255,255,.09); }
 .faq-q {
   display:flex;justify-content:space-between;align-items:center;
-  padding:1.1rem 0;cursor:pointer;font-weight:600;font-size:.88rem;
-  gap:1rem;color:var(--coal);transition:color .2s;
+  padding:.85rem 0;cursor:pointer;font-weight:600;font-size:.88rem;
+  gap:1rem;color:rgba(255,255,255,.85);transition:color .2s;
 }
-.faq-q:hover { color:var(--violet); }
-.faq-icon { font-size:1.2rem;color:var(--violet);flex-shrink:0;transition:transform .25s; }
-.faq-body { font-size:.82rem;color:var(--slate);line-height:1.75;padding-bottom:1rem;display:none; }
+.faq-q:hover { color:var(--orange); }
+.faq-icon { font-size:1.2rem;color:var(--orange);flex-shrink:0;transition:transform .25s; }
+.faq-body { font-size:.84rem;color:rgba(255,255,255,.55);line-height:1.72;padding-bottom:.85rem;display:none; }
 .faq-body.open { display:block; }
 .faq-icon.open { transform:rotate(45deg); }
 
 /* ── REVIEWS ── */
 .reviews-grid { display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem; }
 .review-card {
-  background:var(--white);border:1.5px solid var(--border);border-radius:14px;
-  padding:1.4rem;transition:border-color .22s,transform .22s,box-shadow .22s;
+  background:#ffffff;border:1.5px solid #dddaf0;border-radius:14px;
+  padding:1.1rem;transition:border-color .22s,transform .22s,box-shadow .22s;
 }
-.review-card:hover { border-color:var(--violet);transform:translateY(-3px);box-shadow:0 8px 24px rgba(76,53,222,.1); }
+.review-card:hover { border-color:var(--violet);transform:translateY(-3px);box-shadow:0 8px 24px rgba(45,27,105,.1); }
 .stars { color:var(--orange);font-size:.9rem;margin-bottom:.6rem; }
-.review-text { font-size:.82rem;color:var(--slate);line-height:1.7;margin-bottom:1rem; }
+.review-text { font-size:.85rem;color:#4a5568;line-height:1.7;margin-bottom:.85rem; }
 .reviewer { display:flex;align-items:center;gap:.6rem; }
 .reviewer-avatar { width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--violet),var(--orange));display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.78rem;color:#fff; }
-.reviewer-name { font-size:.8rem;font-weight:700;color:var(--coal); }
-.reviewer-type { font-size:.67rem;color:var(--slate); }
+.reviewer-name { font-size:.82rem;font-weight:700;color:var(--coal); }
+.reviewer-type { font-size:.72rem;color:var(--slate); }
 
 /* ── STATS ── */
-.stat-num { font-family:'Plus Jakarta Sans',sans-serif;font-size:3rem;font-weight:800;color:var(--violet);line-height:1; }
+.stat-num { font-family:'Plus Jakarta Sans',sans-serif;font-size:3rem;font-weight:800;color:var(--violet);line-height:1;letter-spacing:-.03em; }
 .sec-violet .stat-num { color:#fbbf24; }
-.sec-coal .stat-num,.sec-dark .stat-num { color:var(--orange); }
+.sec-coal .stat-num,.sec-dark .stat-num { color:#ffb88a; }
 .stat-label { font-size:.72rem;color:var(--slate);margin-top:.3rem;letter-spacing:.06em;text-transform:uppercase;font-weight:600; }
-.sec-violet .stat-label,.sec-coal .stat-label,.sec-dark .stat-label { color:rgba(255,255,255,.45); }
+.sec-violet .stat-label,.sec-coal .stat-label,.sec-dark .stat-label { color:rgba(255,255,255,.55); }
 
 /* ── CTA ── */
 .cta-sec {
-  background:linear-gradient(140deg,#1a0e6b 0%,var(--violet) 55%,#6d28d9 100%);
+  background:linear-gradient(140deg,#080614 0%,var(--violet) 55%,#4a1a8a 100%);
   padding:6rem 2.5rem;text-align:center;position:relative;overflow:hidden;
 }
 .cta-sec::before {
@@ -498,10 +501,10 @@ nav.scrolled { box-shadow:0 4px 32px rgba(0,0,0,.1); }
 .cta-sec::after {
   content:'';position:absolute;bottom:-30%;right:10%;
   width:500px;height:400px;border-radius:50%;
-  background:radial-gradient(ellipse,rgba(249,115,22,.25) 0%,transparent 65%);
+  background:radial-gradient(ellipse,rgba(232,69,69,.25) 0%,transparent 65%);
 }
 .cta-h2 { font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(2.5rem,5vw,4.5rem);font-weight:800;line-height:.95;letter-spacing:-.035em;margin-bottom:1rem;color:#fff;position:relative;z-index:1; }
-.cta-h2 em { font-style:normal;background:linear-gradient(90deg,#fbbf24,var(--orange));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text; }
+.cta-h2 em { font-style:normal;background:linear-gradient(90deg,#ffb347,var(--orange));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text; }
 .cta-sub { font-size:.95rem;color:rgba(255,255,255,.58);max-width:480px;margin:0 auto 2rem;position:relative;z-index:1; }
 .cta-actions { display:flex;justify-content:center;gap:.85rem;flex-wrap:wrap;position:relative;z-index:1; }
 .btn-wa { background:#25D366;color:#fff;font-weight:700;font-size:.88rem;padding:.9rem 2rem;border:none;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;gap:.5rem;transition:background .2s,transform .15s,box-shadow .2s; }
@@ -511,7 +514,7 @@ nav.scrolled { box-shadow:0 4px 32px rgba(0,0,0,.1); }
 
 /* ── FOOTER ── */
 footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid rgba(255,255,255,.06); }
-.footer-grid { display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;margin-bottom:2.5rem; }
+.footer-grid { display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1.2fr;gap:2.5rem;margin-bottom:2rem; }
 .footer-brand {
   display:flex;align-items:center;gap:.6rem;margin-bottom:.85rem;
 }
@@ -520,34 +523,90 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
   background:var(--violet);
   display:flex;align-items:center;justify-content:center;
   flex-shrink:0;
-  box-shadow:0 4px 12px rgba(76,53,222,.4);
+  box-shadow:0 4px 12px rgba(45,27,105,.4);
 }
 .footer-brand-words { display:flex;flex-direction:column;line-height:1; }
 .footer-brand-top {
   font-family:'Plus Jakarta Sans',sans-serif;
-  font-size:1rem;font-weight:800;letter-spacing:-.02em;
+  font-size:1.1rem;font-weight:800;letter-spacing:-.025em;
   color:var(--white);
   display:flex;align-items:center;gap:.25rem;
 }
-.footer-brand-top .hl { color:#a78bfa; }
+.footer-brand-top .hl { color:#b8a0ff; }
 .footer-brand-sub {
   font-family:'DM Sans',sans-serif;
-  font-size:.5rem;font-weight:600;
+  font-size:.55rem;font-weight:600;
   letter-spacing:.1em;text-transform:uppercase;
-  color:rgba(255,255,255,.3);margin-top:.2rem;
+  color:rgba(255,255,255,.45);margin-top:.25rem;
 }
-.footer-tagline { font-size:.78rem;color:rgba(255,255,255,.3);line-height:1.65;margin-bottom:.85rem; }
-.footer-contact { font-size:.75rem;color:rgba(255,255,255,.35);line-height:2.1; }
-.footer-contact a { color:var(--orange);font-weight:600; }
-.footer-col-title { font-family:'DM Mono',monospace;font-size:.56rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.3);margin-bottom:.85rem; }
+.footer-tagline { font-size:.84rem;color:rgba(255,255,255,.55);line-height:1.65;margin-bottom:.85rem; }
+.footer-contact { font-size:.8rem;color:rgba(255,255,255,.55);line-height:2; }
+.footer-contact a { color:var(--orange);font-weight:600;transition:color .2s; }
+.footer-contact a:hover { color:#fbbf24; }
+.footer-col-title {
+  font-family:'DM Mono',monospace;font-size:.62rem;
+  letter-spacing:.12em;text-transform:uppercase;
+  color:rgba(255,255,255,.5);margin-bottom:.85rem;font-weight:600;
+}
 .footer-col ul { list-style:none; }
-.footer-col ul li { margin-bottom:.45rem; }
-.footer-col ul li a { font-size:.75rem;color:rgba(255,255,255,.3);transition:color .2s; }
-.footer-col ul li a:hover { color:var(--orange); }
-.footer-bottom { border-top:1px solid rgba(255,255,255,.05);padding-top:1.2rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem; }
-.footer-copy { font-size:.67rem;color:rgba(255,255,255,.2); }
+.footer-col ul li { margin-bottom:.55rem; }
+.footer-col ul li a {
+  font-size:.8rem;color:rgba(255,255,255,.5);
+  transition:color .2s,padding-left .2s;display:inline-block;
+}
+.footer-col ul li a:hover { color:var(--orange);padding-left:.35rem; }
+
+/* Footer trust bar */
+.footer-trust-bar {
+  border-top:1px solid rgba(255,255,255,.06);
+  border-bottom:1px solid rgba(255,255,255,.06);
+  padding:.85rem 0;
+  margin-bottom:1.75rem;
+  display:flex;align-items:center;justify-content:center;
+  gap:2rem;flex-wrap:wrap;
+}
+.footer-trust-item {
+  display:flex;align-items:center;gap:.5rem;
+  font-size:.73rem;color:rgba(255,255,255,.55);font-weight:500;
+}
+.footer-trust-item strong { color:rgba(255,220,150,.9);font-weight:700; }
+.footer-trust-dot { width:3px;height:3px;border-radius:50%;background:rgba(255,255,255,.15); }
+
+/* Footer social icons */
+.footer-social { display:flex;gap:.6rem;margin-top:1.1rem; }
+.footer-social a {
+  width:32px;height:32px;border-radius:8px;
+  border:1px solid rgba(255,255,255,.1);
+  display:flex;align-items:center;justify-content:center;
+  color:rgba(255,255,255,.4);font-size:.75rem;
+  transition:border-color .2s,color .2s,background .2s;
+  text-decoration:none;
+}
+.footer-social a:hover { border-color:var(--violet);color:#fff;background:rgba(45,27,105,.25); }
+
+/* Footer badge strip */
+.footer-badges { display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem; }
+.footer-badge {
+  font-family:'DM Mono',monospace;font-size:.52rem;font-weight:600;
+  letter-spacing:.06em;text-transform:uppercase;
+  padding:.22rem .65rem;border-radius:4px;
+  border:1px solid rgba(255,255,255,.1);
+  color:rgba(255,255,255,.4);
+}
+.footer-badge.violet { border-color:rgba(45,27,105,.4);color:#a78bfa;background:rgba(45,27,105,.1); }
+.footer-badge.green  { border-color:rgba(34,197,94,.3);color:#4ade80;background:rgba(34,197,94,.08); }
+.footer-badge.orange { border-color:rgba(232,69,69,.3);color:#fb923c;background:rgba(232,69,69,.08); }
+
+.footer-bottom {
+  border-top:1px solid rgba(255,255,255,.07);
+  padding-top:1.4rem;
+  display:flex;justify-content:space-between;align-items:center;
+  flex-wrap:wrap;gap:1rem;
+}
+.footer-copy { font-size:.72rem;color:rgba(255,255,255,.38);line-height:1.6; }
+.footer-copy span { color:rgba(255,255,255,.5);font-weight:600; }
 .footer-legal { display:flex;gap:1.2rem; }
-.footer-legal a { font-size:.67rem;color:rgba(255,255,255,.2);transition:color .2s; }
+.footer-legal a { font-size:.7rem;color:rgba(255,255,255,.3);transition:color .2s; }
 .footer-legal a:hover { color:var(--orange); }
 
 /* ── WA FLOAT ── */
@@ -570,32 +629,21 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
 /* ── SCROLL ANIMATIONS ── */
 @keyframes fadeUp { from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)} }
 
-/* Base hidden state */
-.sr { opacity:0;will-change:opacity,transform; }
-.sr.fade-up    { transform:translateY(40px); }
-.sr.fade-left  { transform:translateX(-40px); }
-.sr.fade-right { transform:translateX(40px); }
-.sr.scale-in   { transform:scale(.92); }
-.sr.in {
-  opacity:1;transform:none;
-  transition:opacity .7s cubic-bezier(.19,1,.22,1), transform .7s cubic-bezier(.19,1,.22,1);
+/* Scroll Reveal — transform-only, always visible */
+.sr-hidden { opacity:0; transform:translateY(24px); }
+.sr-hidden.in {
+  opacity:1; transform:none;
+  transition: opacity .6s ease, transform .6s cubic-bezier(.19,1,.22,1);
 }
-/* Stagger delays */
-.sr.d1.in { transition-delay:.08s; }
-.sr.d2.in { transition-delay:.16s; }
-.sr.d3.in { transition-delay:.24s; }
-.sr.d4.in { transition-delay:.32s; }
-.sr.d5.in { transition-delay:.4s; }
-.sr.d6.in { transition-delay:.48s; }
+.sr-hidden.d1.in { transition-delay:.06s }
+.sr-hidden.d2.in { transition-delay:.12s }
+.sr-hidden.d3.in { transition-delay:.18s }
+.sr-hidden.d4.in { transition-delay:.24s }
+.sr-hidden.d5.in { transition-delay:.30s }
+.sr-hidden.d6.in { transition-delay:.36s }
 
 /* BBDO parallax word reveal */
-.word-reveal span {
-  display:inline-block;
-  opacity:0;
-  transform:translateY(60px) rotate(2deg);
-  transition:opacity .5s ease, transform .5s cubic-bezier(.34,1.56,.64,1);
-}
-.word-reveal.in span { opacity:1;transform:none; }
+.word-reveal span { display:inline-block; }
 .word-reveal.in span:nth-child(2) { transition-delay:.06s; }
 .word-reveal.in span:nth-child(3) { transition-delay:.12s; }
 .word-reveal.in span:nth-child(4) { transition-delay:.18s; }
@@ -603,13 +651,11 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
 
 /* Horizontal scroll line on section headers */
 .sec-line {
-  width:0;height:3px;
+  width:64px;height:3px;
   background:linear-gradient(90deg,var(--violet),var(--orange));
-  border-radius:2px;margin-top:.75rem;margin-bottom:1.5rem;
-  transition:width .8s cubic-bezier(.19,1,.22,1);
+  border-radius:2px;margin-top:.5rem;margin-bottom:1.1rem;
 }
-.sec-line.in { width:80px; }
-.on-dark .sec-line { background:linear-gradient(90deg,rgba(255,255,255,.4),var(--orange)); }
+.on-dark .sec-line, .sec-coal .sec-line, .sec-dark .sec-line { background:linear-gradient(90deg,rgba(255,200,120,.7),var(--orange)); }
 
 /* Fleet card number counter animation */
 @keyframes countUp { from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none} }
@@ -652,6 +698,9 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
 
   /* Footer */
   .footer-grid         { grid-template-columns:1fr 1fr;gap:2rem; }
+  .footer-trust-bar { gap:1rem; }
+  .footer-trust-dot { display:none; }
+  .footer-badges { gap:.35rem; }
 }
 
 /* ── 768px — Tablet portrait ── */
@@ -669,7 +718,7 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
   /* Booking bar — 2-row */
 
   /* Hero */
-  .hero      { padding:4.5rem 1.25rem 2.5rem; }
+  .hero      { padding:3.5rem 1.25rem 2rem; }
   .hero-tag  { font-size:.55rem; }
   .hero-sub  { font-size:.88rem; }
   .hero-actions { gap:.6rem; }
@@ -702,6 +751,7 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
 
   /* Footer */
   .footer-grid   { grid-template-columns:1fr;gap:1.75rem; }
+  .footer-trust-bar { flex-direction:column;gap:.6rem;text-align:center; }
   .footer-bottom { flex-direction:column;text-align:center;gap:.75rem; }
   .footer-legal  { flex-wrap:wrap;justify-content:center; }
 
@@ -715,7 +765,7 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
 
 /* ── 640px — Large mobile ── */
 @media(max-width:640px){
-  .sec { padding:3.5rem 1.25rem; }
+  .sec { padding:2.75rem 1.25rem; }
 
   /* Nav */
   .nav-logo-mark { width:28px;height:28px; }
@@ -724,7 +774,7 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
   /* Booking bar — full vertical */
 
   /* Hero */
-  .hero      { padding:4rem 1.1rem 2rem;gap:1.5rem; }
+  .hero      { padding:3rem 1.1rem 1.75rem;gap:1.25rem; }
   .hero-h1   { font-size:clamp(2.1rem,10vw,3rem);line-height:.96; }
   .hero-sub  { font-size:.83rem;max-width:100%; }
   .hero-trust { gap:.5rem; }
@@ -763,11 +813,11 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
   .corp-grid { padding:1.5rem!important; }
 
   /* CTA */
-  .cta-sec { padding:4rem 1.25rem; }
+  .cta-sec { padding:3.25rem 1.25rem; }
   .cta-h2  { font-size:clamp(1.8rem,8vw,2.8rem); }
 
   /* Footer */
-  footer { padding:2.5rem 1.25rem 1.25rem; }
+  footer { padding:2rem 1.25rem 1.25rem; }
 }
 
 /* ── 480px — Small mobile ── */
@@ -780,7 +830,7 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
   .nav-cta { padding:.45rem .9rem;font-size:.62rem; }
 
   /* Hero */
-  .hero      { padding:3.5rem 1rem 1.75rem; }
+  .hero      { padding:2.75rem 1rem 1.5rem; }
   .hero-h1   { font-size:clamp(1.9rem,11vw,2.6rem); }
   .hero-tag  { font-size:.52rem;padding:.22rem .65rem; }
   .hero-actions { flex-direction:column; }
@@ -872,7 +922,7 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
 #custom-cursor-ring {
   position:fixed;z-index:99997;pointer-events:none;
   width:36px;height:36px;border-radius:50%;
-  border:1.5px solid rgba(76,53,222,.5);
+  border:1.5px solid rgba(45,27,105,.5);
   transform:translate(-50%,-50%);
   transition:transform .18s ease,width .2s,height .2s,border-color .2s;
 }
@@ -974,28 +1024,45 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
 
 /* ── HD Hero Image Overlay ── */
 .hero-bg-img {
-  position:absolute;inset:0;
-  background:url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1600&q=75&fit=crop') center/cover no-repeat;
-  opacity:.12;mix-blend-mode:luminosity;
-  will-change:transform;
-  transform:scale(1.1);
+  position:absolute;inset:0;z-index:0;
+  background:url('https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=1920&q=85&fit=crop&crop=center') center/cover no-repeat;
+  opacity:.1;
+  pointer-events:none;
 }
 
 /* ── Fleet card HD images ── */
 .fleet-card-img {
-  width:100%;height:160px;object-fit:cover;
-  border-radius:10px;margin-bottom:.85rem;
-  transition:transform .5s cubic-bezier(.25,.46,.45,.94),filter .35s ease;
-  filter:saturate(.85);
+  width:100%;
+  height:168px;
+  object-fit:cover;
+  object-position:center;
+  border-radius:10px;
+  margin-bottom:.85rem;
+  display:block;
+  transition:transform .45s cubic-bezier(.25,.46,.45,.94),filter .3s ease;
+  filter:saturate(.88) brightness(1.02);
+}
+.fleet-card:hover .fleet-card-img {
+  transform:scale(1.04);
+  filter:saturate(1.08) brightness(1.04);
 }
 .fleet-card:hover .fleet-card-img { transform:scale(1.04);filter:saturate(1.1); }
 
 /* ── Route card images ── */
 .route-card-img {
-  width:100%;height:110px;object-fit:cover;
-  border-radius:8px;margin-bottom:.75rem;
-  filter:saturate(.8)brightness(.9);
+  width:100%;
+  height:128px;
+  object-fit:cover;
+  object-position:center;
+  border-radius:8px;
+  margin-bottom:.7rem;
+  display:block;
   transition:transform .4s ease,filter .3s ease;
+  filter:saturate(.85) brightness(.96);
+}
+.route-card:hover .route-card-img {
+  transform:scale(1.04);
+  filter:saturate(1.05) brightness(1.02);
 }
 .route-card:hover .route-card-img { transform:scale(1.03);filter:saturate(1.05)brightness(1); }
 
@@ -1015,18 +1082,7 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
 }
 
 /* ── Scroll reveal upgrade — stagger children ── */
-.sr-grid > * {
-  opacity:0;transform:translateY(32px);
-  transition:opacity .6s ease,transform .6s ease;
-}
-.sr-grid.in > *:nth-child(1){ opacity:1;transform:none;transition-delay:.06s }
-.sr-grid.in > *:nth-child(2){ opacity:1;transform:none;transition-delay:.12s }
-.sr-grid.in > *:nth-child(3){ opacity:1;transform:none;transition-delay:.18s }
-.sr-grid.in > *:nth-child(4){ opacity:1;transform:none;transition-delay:.24s }
-.sr-grid.in > *:nth-child(5){ opacity:1;transform:none;transition-delay:.30s }
-.sr-grid.in > *:nth-child(6){ opacity:1;transform:none;transition-delay:.36s }
-.sr-grid.in > *:nth-child(7){ opacity:1;transform:none;transition-delay:.42s }
-.sr-grid.in > *:nth-child(8){ opacity:1;transform:none;transition-delay:.48s }
+/* sr-grid disabled */
 
 /* ── Text readability upgrades ── */
 .fleet-card { color:var(--coal); }
@@ -1048,16 +1104,16 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
   opacity:.06;pointer-events:none;
 }
 .sec-routes::before {
-  background-image:url('https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=1400&q=60&fit=crop');
+  background-image:url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1600&q=70&fit=crop&crop=center');
 }
 .sec-faq::before {
-  background-image:url('https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=1400&q=60&fit=crop');
+  background-image:url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1600&q=70&fit=crop&crop=center');
 }
 
 /* ── Price table enhanced readability ── */
 .price-table { background:#fff;border-radius:12px;overflow:hidden; }
-.price-table thead tr { background:var(--ink); }
-.price-table th { color:#fff;background:var(--ink);font-size:.72rem; }
+.price-table thead tr { background:#1a1b2e; }
+.price-table th { color:rgba(255,220,150,.9);background:#1a1b2e;font-size:.72rem;letter-spacing:.06em; }
 .price-table tbody tr:nth-child(even) td { background:var(--mist); }
 .price-table tr td:last-child { font-size:1.1rem;font-weight:800;color:var(--violet); }
 
@@ -1071,6 +1127,21 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
   transition:width .25s ease;
 }
 .nav-links a:hover::after { width:100%; }
+
+/* Image shimmer loading placeholder */
+.fleet-card-img, .route-card-img {
+  background: linear-gradient(90deg, #e8e4f0 25%, #f0eef8 50%, #e8e4f0 75%);
+  background-size: 200% 100%;
+  animation: img-shimmer 1.5s ease infinite;
+}
+.fleet-card-img[src], .route-card-img[src] {
+  animation: none;
+  background: none;
+}
+@keyframes img-shimmer {
+  0%   { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
 </style>
 </head>
 <body>
@@ -1136,6 +1207,7 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
 
 <!-- HERO -->
 <section class="hero" id="home">
+  <div class="hero-bg-img" aria-hidden="true"></div>
   <div class="hero-left">
     <div class="hero-tag">Bihar's Most Trusted Car Rental Service</div>
     <h1 class="hero-h1">
@@ -1217,20 +1289,20 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
 <!-- FLEET -->
 <section class="sec sec-coal" id="fleet">
   <div class="mx">
-    <span class="section-label sr">Our Fleet</span>
-    <h2 class="sec-title sr on-dark">Choose by Journey,<br>Not Just Budget.</h2>
+    <span class="section-label" style="color:rgba(255,255,255,.5)">Our Fleet</span>
+    <h2 class="sec-title on-dark">Choose by Journey,<br>Not Just Budget.</h2>
     <div class="sec-line"></div>
-    <div class="veh-tabs sr d1">
+    <div class="veh-tabs">
       <button class="veh-tab active">🚗 All Vehicles</button>
       <button class="veh-tab">🚗 Sedan</button>
       <button class="veh-tab">🚙 SUV / MUV</button>
       <button class="veh-tab">🚐 Minivan</button>
       <button class="veh-tab">🏎️ Prestige</button>
     </div>
-    <p class="sec-sub sr on-dark">Every car arrives clean, on time, and with a background-verified driver who knows your route. We don't just rent cars — we deliver peace of mind.</p>
+    <p class="sec-sub on-dark">Every car arrives clean, on time, and with a background-verified driver who knows your route. We don't just rent cars — we deliver peace of mind.</p>
     <div class="fleet-grid">
-      <div class="fleet-card sr d1">
-        <img class="fleet-card-img" src="https://images.unsplash.com/photo-1590362891991-f776e747a588?w=500&h=280&fit=crop&q=80" alt="Swift Dzire car rental Patna">
+      <div class="fleet-card">
+        <img class="fleet-card-img" src="https://images.unsplash.com/photo-1609521263047-f8f205293f24?w=600&h=340&fit=crop&q=90&crop=center" decoding="async" alt="Swift Dzire car rental Patna">
         <div class="fleet-img">🚗</div>
         <div class="fleet-name">Swift Dzire</div>
         <div style="font-size:.7rem;font-weight:700;color:var(--violet);background:var(--violet-l);padding:.22rem .6rem;border-radius:4px;display:inline-block;margin-bottom:.4rem">✓ Best for Daily Commutes &amp; Solo Travel</div>
@@ -1238,8 +1310,8 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
         <div class="fleet-price-row"><span class="fp-from">from</span><span class="fp-amount">₹999</span><span class="fp-per">/day local</span></div>
         <a href="https://wa.me/916203334506?text=Hi%2C%20I%20want%20to%20book%20Swift%20Dzire%20in%20Patna" target="_blank" class="fleet-cta">Book Now →</a>
       </div>
-      <div class="fleet-card sr d2">
-        <img class="fleet-card-img" src="https://images.unsplash.com/photo-1617469767745-e6ef84eccf0e?w=500&h=280&fit=crop&q=80" alt="Honda City car rental Patna">
+      <div class="fleet-card">
+        <img class="fleet-card-img" src="https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=600&h=340&fit=crop&q=90&crop=center" decoding="async" alt="Honda City car rental Patna">
         <div class="fleet-img">🚗</div>
         <div class="fleet-name">Honda City / Ciaz</div>
         <div style="font-size:.7rem;font-weight:700;color:var(--violet);background:var(--violet-l);padding:.22rem .6rem;border-radius:4px;display:inline-block;margin-bottom:.4rem">✓ Perfect for Business Travel</div>
@@ -1247,8 +1319,8 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
         <div class="fleet-price-row"><span class="fp-from">from</span><span class="fp-amount">₹1,400</span><span class="fp-per">/day local</span></div>
         <a href="https://wa.me/916203334506?text=Hi%2C%20I%20want%20to%20book%20Honda%20City%20in%20Patna" target="_blank" class="fleet-cta">Book Now →</a>
       </div>
-      <div class="fleet-card sr d3">
-        <img class="fleet-card-img" src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=500&h=280&fit=crop&q=80" alt="Ertiga family car rental Patna">
+      <div class="fleet-card">
+        <img class="fleet-card-img" src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=600&h=340&fit=crop&q=90&crop=center" decoding="async" alt="Ertiga family car rental Patna">
         <div class="fleet-img">🚙</div>
         <div class="fleet-name">Ertiga</div>
         <div style="font-size:.7rem;font-weight:700;color:var(--violet);background:var(--violet-l);padding:.22rem .6rem;border-radius:4px;display:inline-block;margin-bottom:.4rem">✓ Ideal for Family Weekend Getaways</div>
@@ -1256,17 +1328,17 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
         <div class="fleet-price-row"><span class="fp-from">from</span><span class="fp-amount">₹1,800</span><span class="fp-per">/day local</span></div>
         <a href="https://wa.me/916203334506?text=Hi%2C%20I%20want%20to%20book%20Ertiga%20in%20Patna" target="_blank" class="fleet-cta">Book Now →</a>
       </div>
-      <div class="fleet-card sr d4">
-        <img class="fleet-card-img" src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=500&h=280&fit=crop&q=80" alt="Innova Crysta rental Patna">
+      <div class="fleet-card">
+        <img class="fleet-card-img" src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=600&h=340&fit=crop&q=90&crop=center" decoding="async" alt="Innova Crysta rental Patna">
         <div class="fleet-img">🚙</div>
         <div class="fleet-name">Innova Crysta</div>
-        <div style="font-size:.7rem;font-weight:700;color:var(--orange);background:rgba(249,115,22,.1);padding:.22rem .6rem;border-radius:4px;display:inline-block;margin-bottom:.4rem">★ Most Booked — Outstation &amp; Group Travel</div>
+        <div style="font-size:.7rem;font-weight:700;color:var(--orange);background:rgba(232,69,69,.12);padding:.22rem .6rem;border-radius:4px;display:inline-block;margin-bottom:.4rem">★ Most Booked — Outstation &amp; Group Travel</div>
         <div class="fleet-specs"><span class="spec">7 Seats</span><span class="spec">SUV</span><span class="spec">AC</span><span class="spec">Popular</span></div>
         <div class="fleet-price-row"><span class="fp-from">from</span><span class="fp-amount">₹2,200</span><span class="fp-per">/day local</span></div>
         <a href="https://wa.me/916203334506?text=Hi%2C%20I%20want%20to%20book%20Innova%20Crysta%20in%20Patna" target="_blank" class="fleet-cta">Book Now →</a>
       </div>
-      <div class="fleet-card sr d5">
-        <img class="fleet-card-img" src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=500&h=280&fit=crop&q=80" alt="Tempo Traveller group rental Patna">
+      <div class="fleet-card">
+        <img class="fleet-card-img" src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=600&h=340&fit=crop&q=90&crop=center" decoding="async" alt="Tempo Traveller group rental Patna">
         <div class="fleet-img">🚐</div>
         <div class="fleet-name">Tempo Traveller</div>
         <div style="font-size:.7rem;font-weight:700;color:var(--violet);background:var(--violet-l);padding:.22rem .6rem;border-radius:4px;display:inline-block;margin-bottom:.4rem">✓ Best for Group Tours &amp; Pilgrimages</div>
@@ -1274,11 +1346,11 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
         <div class="fleet-price-row"><span class="fp-from">from</span><span class="fp-amount">₹3,500</span><span class="fp-per">/day local</span></div>
         <a href="https://wa.me/916203334506?text=Hi%2C%20I%20want%20to%20book%20Tempo%20Traveller%20in%20Patna" target="_blank" class="fleet-cta">Book Now →</a>
       </div>
-      <div class="fleet-card sr d6">
-        <img class="fleet-card-img" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=280&fit=crop&q=80" alt="Fortuner luxury car rental Patna wedding">
+      <div class="fleet-card">
+        <img class="fleet-card-img" src="https://images.unsplash.com/photo-1563720223185-11003d516935?w=600&h=340&fit=crop&q=90&crop=center" decoding="async" alt="Fortuner luxury car rental Patna wedding">
         <div class="fleet-img">🏎️</div>
         <div class="fleet-name">Fortuner / Crysta Luxury</div>
-        <div style="font-size:.7rem;font-weight:700;color:var(--orange);background:rgba(249,115,22,.1);padding:.22rem .6rem;border-radius:4px;display:inline-block;margin-bottom:.4rem">★ Prestige — Weddings &amp; Corporate Events</div>
+        <div style="font-size:.7rem;font-weight:700;color:var(--orange);background:rgba(232,69,69,.12);padding:.22rem .6rem;border-radius:4px;display:inline-block;margin-bottom:.4rem">★ Prestige — Weddings &amp; Corporate Events</div>
         <div class="fleet-specs"><span class="spec">Wedding</span><span class="spec">Corporate</span><span class="spec">Premium</span></div>
         <div class="fleet-price-row"><span class="fp-from">from</span><span class="fp-amount">₹4,500</span><span class="fp-per">/day</span></div>
         <a href="https://wa.me/916203334506?text=Hi%2C%20I%20want%20to%20book%20Fortuner%20in%20Patna" target="_blank" class="fleet-cta">Book Now →</a>
@@ -1286,22 +1358,25 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
     </div>
 
     <!-- Prestige Collection Upsell -->
-    <div style="margin-top:3rem;background:linear-gradient(135deg,rgba(76,53,222,.12),rgba(249,115,22,.08));border:1.5px solid rgba(76,53,222,.2);border-radius:16px;padding:2rem;display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap">
+    <div style="margin-top:2rem;background:linear-gradient(135deg,rgba(45,27,105,.4),rgba(30,20,70,.65));border:1.5px solid rgba(139,92,246,.4);border-radius:16px;padding:2rem;display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap">
       <div>
-        <div style="font-family:'DM Mono',monospace;font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;color:var(--orange);margin-bottom:.5rem">✦ Prestige Collection</div>
+        <div style="font-family:'DM Mono',monospace;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);margin-bottom:.5rem">✦ Prestige Collection</div>
         <div style="font-family:'Plus Jakarta Sans',sans-serif;font-size:1.4rem;font-weight:800;color:#fff;letter-spacing:-.025em;margin-bottom:.4rem">Fortuner · Crysta GX · BMW 5 Series</div>
-        <div style="font-size:.82rem;color:rgba(255,255,255,.55);max-width:480px;line-height:1.65">For weddings, corporate delegations, and high-profile events — our luxury fleet comes fully cleaned, decorated on request, and driven by uniformed chauffeurs. GST invoice included.</div>
+        <div style="font-size:.82rem;color:rgba(255,255,255,.75);max-width:480px;line-height:1.65">For weddings, corporate delegations, and high-profile events — our luxury fleet comes fully cleaned, decorated on request, and driven by uniformed chauffeurs. GST invoice included.</div>
       </div>
       <a href="https://wa.me/916203334506?text=Hi%2C%20I%20need%20your%20Prestige%20Collection%20fleet%20for%20an%20event%20in%20Patna" target="_blank" style="background:var(--orange);color:#fff;font-weight:700;font-size:.82rem;padding:.88rem 1.8rem;border-radius:10px;white-space:nowrap;display:inline-flex;align-items:center;gap:.5rem;transition:background .2s" onmouseover="this.style.background='#ea6c0a'" onmouseout="this.style.background='var(--orange)'">Enquire About Prestige →</a>
     </div>
 
+  </div>
+</section>
+
 <!-- PRICE TABLE -->
 <section class="sec sec-dark" id="prices">
   <div class="mx">
-    <span class="section-label sr">Patna Car Rental Price List</span>
-    <h2 class="sec-title sr on-dark">Transparent Pricing.<br>No Surprises.</h2>
+    <span class="section-label" style="color:rgba(255,255,255,.55)">Patna Car Rental Price List</span>
+    <h2 class="sec-title on-dark">Transparent Pricing.<br>No Surprises.</h2>
     <div class="sec-line on-dark"></div>
-    <p class="sec-sub sr">These are our standard rates for Patna local, outstation, and airport trips. All-inclusive — driver, fuel, toll not included for outstation.</p>
+    <p class="sec-sub on-dark">These are our standard rates for Patna local, outstation, and airport trips. All-inclusive — driver, fuel, toll not included for outstation.</p>
 
     <div class="price-table-wrap" style="overflow-x:auto;border-radius:10px;border:1px solid rgba(255,255,255,.07);-webkit-overflow-scrolling:touch">
       <table class="price-table">
@@ -1343,69 +1418,69 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
         </tbody>
       </table>
     </div>
-    <p style="font-size:.72rem;color:rgba(255,255,255,.3);margin-top:.85rem;">* Prices include driver charges. Fuel, tolls &amp; parking extra for outstation. GST applicable.</p>
+    <p style="font-size:.72rem;color:rgba(255,255,255,.5);margin-top:.75rem;">* Prices include driver charges. Fuel, tolls &amp; parking extra for outstation. GST applicable.</p>
   </div>
 </section>
 
 <!-- OUTSTATION ROUTES -->
-<section class="sec sec-coal" id="routes">
+<section class="sec sec-light" id="routes">
   <div class="mx">
-    <span class="section-label sr">Outstation Cabs from Patna</span>
-    <h2 class="sec-title sr">Popular Routes &<br>Affordable Rates</h2>
+    <span class="section-label">Outstation Cabs from Patna</span>
+    <h2 class="sec-title" style="color:var(--coal)">Popular Routes &<br>Affordable Rates</h2>
     <div class="sec-line"></div>
-    <p class="sec-sub sr">Budget-friendly outstation cabs from Patna to Rajgir, Gaya, Varanasi, Bodhgaya and more. One-way and round trip available.</p>
+    <p class="sec-sub" style="color:var(--slate)">Budget-friendly outstation cabs from Patna to Rajgir, Gaya, Varanasi, Bodhgaya and more. One-way and round trip available.</p>
     <div class="routes-grid">
-      <div class="route-card sr">
-        <img class="route-card-img" src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=400&h=200&fit=crop&q=80" alt="Patna to Rajgir road">
+      <div class="route-card">
+        <img class="route-card-img" src="https://images.unsplash.com/photo-1609921212029-bb5a28e60960?w=500&h=260&fit=crop&q=90&crop=center" decoding="async" alt="Patna to Rajgir road">
         <div class="route-from-to">Patna <span class="route-arrow">→</span> Rajgir</div>
         <div class="route-meta">~100 km &nbsp;·&nbsp; ~2.5 hrs &nbsp;·&nbsp; Swift Dzire</div>
         <div class="route-price">₹1,200</div>
         <div class="route-price-label">One-way with driver</div>
       </div>
-      <div class="route-card sr">
-        <img class="route-card-img" src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=400&h=200&fit=crop&q=80" alt="Patna to Gaya road">
+      <div class="route-card">
+        <img class="route-card-img" src="https://images.unsplash.com/photo-1615461066841-6116e61058f4?w=500&h=260&fit=crop&q=90&crop=center" decoding="async" alt="Patna to Gaya road">
         <div class="route-from-to">Patna <span class="route-arrow">→</span> Gaya</div>
         <div class="route-meta">~120 km &nbsp;·&nbsp; ~3 hrs &nbsp;·&nbsp; Swift Dzire</div>
         <div class="route-price">₹1,499</div>
         <div class="route-price-label">One-way with driver</div>
       </div>
-      <div class="route-card sr">
-        <img class="route-card-img" src="https://images.unsplash.com/photo-1548013146-72479768bada?w=400&h=200&fit=crop&q=80" alt="Patna to Bodhgaya">
+      <div class="route-card">
+        <img class="route-card-img" src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=500&h=260&fit=crop&q=90&crop=center" decoding="async" alt="Patna to Bodhgaya">
         <div class="route-from-to">Patna <span class="route-arrow">→</span> Bodhgaya</div>
         <div class="route-meta">~135 km &nbsp;·&nbsp; ~3.5 hrs</div>
         <div class="route-price">₹1,650</div>
         <div class="route-price-label">One-way with driver</div>
       </div>
-      <div class="route-card sr">
-        <img class="route-card-img" src="https://images.unsplash.com/photo-1561361058-c24e021e2980?w=400&h=200&fit=crop&q=80" alt="Patna to Varanasi highway">
+      <div class="route-card">
+        <img class="route-card-img" src="https://images.unsplash.com/photo-1561361058-c24e021e2980?w=500&h=260&fit=crop&q=90&crop=center" decoding="async" alt="Patna to Varanasi highway">
         <div class="route-from-to">Patna <span class="route-arrow">→</span> Varanasi</div>
         <div class="route-meta">~245 km &nbsp;·&nbsp; ~5 hrs &nbsp;·&nbsp; Innova</div>
         <div class="route-price">₹4,400</div>
         <div class="route-price-label">One-way with driver</div>
       </div>
-      <div class="route-card sr">
-        <img class="route-card-img" src="https://images.unsplash.com/photo-1590159983013-d4de8b5dce32?w=400&h=200&fit=crop&q=80" alt="Patna to Nalanda ruins">
+      <div class="route-card">
+        <img class="route-card-img" src="https://images.unsplash.com/photo-1548013146-72479768bada?w=500&h=260&fit=crop&q=90&crop=center" decoding="async" alt="Patna to Nalanda ruins">
         <div class="route-from-to">Patna <span class="route-arrow">→</span> Nalanda</div>
         <div class="route-meta">~90 km &nbsp;·&nbsp; ~2 hrs</div>
         <div class="route-price">₹1,100</div>
         <div class="route-price-label">One-way with driver</div>
       </div>
-      <div class="route-card sr">
-        <img class="route-card-img" src="https://images.unsplash.com/photo-1504214208698-ea1916a2195a?w=400&h=200&fit=crop&q=80" alt="Patna to Muzaffarpur road">
+      <div class="route-card">
+        <img class="route-card-img" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=500&h=260&fit=crop&q=90&crop=center" decoding="async" alt="Patna to Muzaffarpur road">
         <div class="route-from-to">Patna <span class="route-arrow">→</span> Muzaffarpur</div>
         <div class="route-meta">~80 km &nbsp;·&nbsp; ~2 hrs</div>
         <div class="route-price">₹999</div>
         <div class="route-price-label">One-way with driver</div>
       </div>
-      <div class="route-card sr">
-        <img class="route-card-img" src="https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=400&h=200&fit=crop&q=80" alt="Patna to Ranchi highway">
+      <div class="route-card">
+        <img class="route-card-img" src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=500&h=260&fit=crop&q=90&crop=center" decoding="async" alt="Patna to Ranchi highway">
         <div class="route-from-to">Patna <span class="route-arrow">→</span> Ranchi</div>
         <div class="route-meta">~350 km &nbsp;·&nbsp; ~7 hrs &nbsp;·&nbsp; Innova</div>
         <div class="route-price">₹6,300</div>
         <div class="route-price-label">One-way with driver</div>
       </div>
-      <div class="route-card sr">
-        <img class="route-card-img" src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=400&h=200&fit=crop&q=80" alt="Patna airport transfer">
+      <div class="route-card">
+        <img class="route-card-img" src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=500&h=260&fit=crop&q=90&crop=center" decoding="async" alt="Patna airport transfer">
         <div class="route-from-to">Patna Airport <span class="route-arrow">→</span> City</div>
         <div class="route-meta">JPIA Airport · 24/7 Available</div>
         <div class="route-price">₹699</div>
@@ -1418,47 +1493,47 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
 <!-- SERVICES -->
 <section class="sec sec-light" id="services">
   <div class="mx">
-    <span class="section-label sr" style="color:var(--violet)">How We Serve You</span>
-    <h2 class="sec-title sr">Every Journey in Patna,<br>Handled with Care.</h2>
-    <div class="sec-line sr"></div>
-    <p class="sec-sub sr">We are not just a cab booking service — we are your travel partner across Bihar. From a 3 AM airport pickup to a 30-day corporate contract, we show up on time, every time.</p>
+    <span class="section-label" style="color:var(--violet)">How We Serve You</span>
+    <h2 class="sec-title">Every Journey in Patna,<br>Handled with Care.</h2>
+    <div class="sec-line"></div>
+    <p class="sec-sub">We are not just a cab booking service — we are your travel partner across Bihar. From a 3 AM airport pickup to a 30-day corporate contract, we show up on time, every time.</p>
     <div class="why-grid">
-      <div class="why-item sr d1">
+      <div class="why-item">
         <div class="why-icon">✈️</div>
         <div class="why-title">Patna Airport Transfer</div>
         <div class="why-desc">Flight delayed? Driver waits. We monitor flight arrivals at JPIA and adjust pickup time automatically. Meet &amp; greet available. Swift Dzire from ₹699.</div>
       </div>
-      <div class="why-item sr d2">
+      <div class="why-item">
         <div class="why-icon">🚉</div>
         <div class="why-title">Railway Station Pickup</div>
         <div class="why-desc">Patna Junction, Rajendra Nagar, Patna Sahib — confirmed driver dispatched before your train arrives. No waiting at the gate in the dark.</div>
       </div>
-      <div class="why-item sr d3">
+      <div class="why-item">
         <div class="why-icon">🛣️</div>
         <div class="why-title">Outstation Cab Service</div>
         <div class="why-desc">Patna to Rajgir, Gaya, Varanasi, Ranchi and beyond. Comfortable Innova Crysta recommended for journeys over 200 km — spacious, reliable, and worth every rupee.</div>
       </div>
-      <div class="why-item sr d4">
+      <div class="why-item">
         <div class="why-icon">🔑</div>
         <div class="why-title">Self Drive Car Rental</div>
         <div class="why-desc">Prefer the wheel yourself? Drive a well-maintained Swift Dzire or Hyundai i20 across Patna. Valid DL required. From ₹799/day with insurance cover.</div>
       </div>
-      <div class="why-item sr d5">
+      <div class="why-item">
         <div class="why-icon">📅</div>
         <div class="why-title">Monthly Car Rental</div>
         <div class="why-desc">Our most popular plan for professionals relocating to Patna. Dedicated driver, fixed monthly billing, and zero hassle. From ₹18,000/month — less than a hire.</div>
       </div>
-      <div class="why-item sr d6">
+      <div class="why-item">
         <div class="why-icon">💍</div>
         <div class="why-title">Wedding Car Rental</div>
         <div class="why-desc">Your wedding deserves the best first impression. Decorated Fortuner, Crysta, or Audi — with a uniformed chauffeur for the baraat. Full-day packages available.</div>
       </div>
-      <div class="why-item sr">
+      <div class="why-item">
         <div class="why-icon">🕌</div>
         <div class="why-title">Pilgrimage &amp; Tour Circuit</div>
         <div class="why-desc">Buddhist circuit — Bodhgaya, Rajgir, Nalanda. Hindu pilgrimage — Gaya, Vishnupad Temple. Our drivers know these routes like locals, because they are.</div>
       </div>
-      <div class="why-item sr">
+      <div class="why-item">
         <div class="why-icon">🎓</div>
         <div class="why-title">Student &amp; Family Transfers</div>
         <div class="why-desc">Dropping your child to NIT Patna, Patna Medical College, or IIT? Safe, tracked, and on time. Monthly plans available for regular school runs too.</div>
@@ -1466,17 +1541,17 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
     </div>
 
     <!-- Corporate Solutions Block -->
-    <div class="corp-grid" style="margin-top:3.5rem;background:#fff;border:1.5px solid var(--border);border-radius:16px;padding:2.5rem;display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center">
+    <div class="corp-grid" style="margin-top:2.5rem;background:#fff;border:1.5px solid var(--border);border-radius:16px;padding:2rem;display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center">
       <div>
         <div style="font-family:'DM Mono',monospace;font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;color:var(--violet);margin-bottom:.65rem">Corporate Solutions</div>
         <div style="font-family:'Plus Jakarta Sans',sans-serif;font-size:1.5rem;font-weight:800;color:var(--coal);letter-spacing:-.025em;margin-bottom:.75rem">Built for Patna's<br>Growing Businesses.</div>
         <p style="font-size:.85rem;color:var(--slate);line-height:1.72;margin-bottom:1.25rem">Whether you're managing a team of 5 or 500 employees across Patna's business corridors — we offer fleet solutions that scale with your company.</p>
         <ul style="list-style:none;display:flex;flex-direction:column;gap:.55rem">
-          <li style="font-size:.82rem;color:var(--coal);display:flex;align-items:center;gap:.55rem"><span style="color:var(--violet);font-weight:700">✓</span> Monthly billing with consolidated GST invoice</li>
-          <li style="font-size:.82rem;color:var(--coal);display:flex;align-items:center;gap:.55rem"><span style="color:var(--violet);font-weight:700">✓</span> Dedicated relationship manager for your account</li>
-          <li style="font-size:.82rem;color:var(--coal);display:flex;align-items:center;gap:.55rem"><span style="color:var(--violet);font-weight:700">✓</span> Airport &amp; inter-city transfers for visiting executives</li>
-          <li style="font-size:.82rem;color:var(--coal);display:flex;align-items:center;gap:.55rem"><span style="color:var(--violet);font-weight:700">✓</span> Priority dispatch — guaranteed vehicle in &lt;30 minutes</li>
-          <li style="font-size:.82rem;color:var(--coal);display:flex;align-items:center;gap:.55rem"><span style="color:var(--violet);font-weight:700">✓</span> Clean, uniformed drivers for client-facing trips</li>
+          <li style="font-size:.82rem;color:var(--coal);display:flex;align-items:center;gap:.55rem"><span style="color:var(--orange);font-weight:700">✓</span> Monthly billing with consolidated GST invoice</li>
+          <li style="font-size:.82rem;color:var(--coal);display:flex;align-items:center;gap:.55rem"><span style="color:var(--orange);font-weight:700">✓</span> Dedicated relationship manager for your account</li>
+          <li style="font-size:.82rem;color:var(--coal);display:flex;align-items:center;gap:.55rem"><span style="color:var(--orange);font-weight:700">✓</span> Airport &amp; inter-city transfers for visiting executives</li>
+          <li style="font-size:.82rem;color:var(--coal);display:flex;align-items:center;gap:.55rem"><span style="color:var(--orange);font-weight:700">✓</span> Priority dispatch — guaranteed vehicle in &lt;30 minutes</li>
+          <li style="font-size:.82rem;color:var(--coal);display:flex;align-items:center;gap:.55rem"><span style="color:var(--orange);font-weight:700">✓</span> Clean, uniformed drivers for client-facing trips</li>
         </ul>
       </div>
       <div style="background:var(--mist);border-radius:12px;padding:1.75rem">
@@ -1488,7 +1563,7 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
     </div>
 
     <!-- City Guide: Why Choose Our Patna to Varanasi Service -->
-    <div style="margin-top:3.5rem">
+    <div style="margin-top:2rem">
       <div style="font-family:'DM Mono',monospace;font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;color:var(--violet);margin-bottom:1rem">Why Choose Our Route Services</div>
       <div class="city-guides-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1rem">
         <div style="background:#fff;border:1.5px solid var(--border);border-radius:12px;padding:1.4rem">
@@ -1511,32 +1586,32 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
 <!-- WHY US -->
 <section class="sec sec-dark">
   <div class="mx">
-    <span class="section-label sr">By the Numbers</span>
-    <h2 class="sec-title sr on-dark">Trust Isn't Claimed.<br>It's Earned.</h2>
-    <div class="sec-line on-dark sr"></div>
-    <p class="sec-sub sr on-dark">Five years of showing up on time — before 2 AM airport runs, through monsoon roads, and across every highway in Bihar.</p>
-    <div class="stats-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:2rem;margin-top:2rem">
-      <div class="sr d1" style="text-align:center;padding:1.5rem;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:12px">
+    <span class="section-label" style="color:rgba(255,255,255,.5)">By the Numbers</span>
+    <h2 class="sec-title on-dark">Trust Isn't Claimed.<br>It's Earned.</h2>
+    <div class="sec-line on-dark"></div>
+    <p class="sec-sub on-dark">Five years of showing up on time — before 2 AM airport runs, through monsoon roads, and across every highway in Bihar.</p>
+    <div class="stats-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1.5rem;margin-top:1.5rem">
+      <div class="-hidden" style="text-align:center;padding:1.5rem;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px">
         <div class="stat-num" data-val="500+">500+</div>
         <div class="stat-label">Verified Trips / Month</div>
       </div>
-      <div class="sr d2" style="text-align:center;padding:1.5rem;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:12px">
+      <div class="-hidden" style="text-align:center;padding:1.5rem;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px">
         <div class="stat-num" data-val="4.8★">4.8★</div>
         <div class="stat-label">Average Customer Rating</div>
       </div>
-      <div class="sr d3" style="text-align:center;padding:1.5rem;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:12px">
+      <div class="-hidden" style="text-align:center;padding:1.5rem;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px">
         <div class="stat-num" data-val="24/7">24/7</div>
         <div class="stat-label">Support Available</div>
       </div>
-      <div class="sr d4" style="text-align:center;padding:1.5rem;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:12px">
+      <div class="-hidden" style="text-align:center;padding:1.5rem;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px">
         <div class="stat-num" data-val="0">0</div>
         <div class="stat-label">Hidden Charges. Ever.</div>
       </div>
-      <div class="sr d5" style="text-align:center;padding:1.5rem;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:12px">
+      <div class="-hidden" style="text-align:center;padding:1.5rem;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px">
         <div class="stat-num" data-val="5+">5+</div>
         <div class="stat-label">Years Serving Bihar</div>
       </div>
-      <div class="sr d6" style="text-align:center;padding:1.5rem;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:12px">
+      <div class="-hidden" style="text-align:center;padding:1.5rem;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px">
         <div class="stat-num">GST</div>
         <div class="stat-label">Invoice on Every Booking</div>
       </div>
@@ -1547,62 +1622,62 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
 <!-- REVIEWS -->
 <section class="sec sec-coal">
   <div class="mx">
-    <span class="section-label sr">Social Proof</span>
-    <h2 class="sec-title sr">Real Trips.<br>Real Feedback.</h2>
-    <div class="sec-line sr"></div>
+    <span class="section-label" style="color:rgba(255,255,255,.5)">Social Proof</span>
+    <h2 class="sec-title on-dark">Real Trips.<br>Real Feedback.</h2>
+    <div class="sec-line"></div>
 
     <!-- Case Studies Strip -->
-    <div class="case-studies-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin-bottom:2.5rem">
-      <div class="sr d1" style="background:linear-gradient(135deg,rgba(76,53,222,.15),rgba(76,53,222,.05));border:1px solid rgba(76,53,222,.25);border-radius:12px;padding:1.2rem">
+    <div class="case-studies-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin-bottom:1.75rem">
+      <div class="-hidden" style="background:linear-gradient(135deg,rgba(75,47,180,.35),rgba(45,27,105,.18));border:1px solid rgba(139,92,246,.35);border-radius:12px;padding:1.2rem">
         <div style="font-family:'DM Mono',monospace;font-size:.55rem;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);margin-bottom:.5rem">Recent Trip</div>
-        <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:.88rem;color:#fff;margin-bottom:.35rem">5 Executives · JPIA → Patna City</div>
-        <div style="font-size:.75rem;color:rgba(255,255,255,.5)">Innova Crysta · 6:45 AM arrival · 2 hrs service · GST invoice to HQ</div>
+        <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:.9rem;color:#fff;margin-bottom:.35rem">5 Executives · JPIA → Patna City</div>
+        <div style="font-size:.76rem;color:rgba(255,255,255,.65)">Innova Crysta · 6:45 AM arrival · 2 hrs service · GST invoice to HQ</div>
       </div>
-      <div class="sr d2" style="background:linear-gradient(135deg,rgba(76,53,222,.15),rgba(76,53,222,.05));border:1px solid rgba(76,53,222,.25);border-radius:12px;padding:1.2rem">
+      <div class="-hidden" style="background:linear-gradient(135deg,rgba(75,47,180,.35),rgba(45,27,105,.18));border:1px solid rgba(139,92,246,.35);border-radius:12px;padding:1.2rem">
         <div style="font-family:'DM Mono',monospace;font-size:.55rem;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);margin-bottom:.5rem">Recent Trip</div>
-        <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:.88rem;color:#fff;margin-bottom:.35rem">Wedding Baraat · Boring Road</div>
-        <div style="font-size:.75rem;color:rgba(255,255,255,.5)">2 × Fortuner decorated · Full day · Uniformed driver · On-time arrival</div>
+        <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:.9rem;color:#fff;margin-bottom:.35rem">Wedding Baraat · Boring Road</div>
+        <div style="font-size:.76rem;color:rgba(255,255,255,.65)">2 × Fortuner decorated · Full day · Uniformed driver · On-time arrival</div>
       </div>
-      <div class="sr d3" style="background:linear-gradient(135deg,rgba(76,53,222,.15),rgba(76,53,222,.05));border:1px solid rgba(76,53,222,.25);border-radius:12px;padding:1.2rem">
+      <div class="-hidden" style="background:linear-gradient(135deg,rgba(75,47,180,.35),rgba(45,27,105,.18));border:1px solid rgba(139,92,246,.35);border-radius:12px;padding:1.2rem">
         <div style="font-family:'DM Mono',monospace;font-size:.55rem;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);margin-bottom:.5rem">Recent Trip</div>
-        <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:.88rem;color:#fff;margin-bottom:.35rem">Buddhist Circuit · 3-Day Tour</div>
-        <div style="font-size:.75rem;color:rgba(255,255,255,.5)">Bodhgaya · Rajgir · Nalanda · Tempo Traveller · 14 pilgrims · Hassle-free</div>
+        <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:.9rem;color:#fff;margin-bottom:.35rem">Buddhist Circuit · 3-Day Tour</div>
+        <div style="font-size:.76rem;color:rgba(255,255,255,.65)">Bodhgaya · Rajgir · Nalanda · Tempo Traveller · 14 pilgrims · Hassle-free</div>
       </div>
-      <div class="sr d4" style="background:linear-gradient(135deg,rgba(76,53,222,.15),rgba(76,53,222,.05));border:1px solid rgba(76,53,222,.25);border-radius:12px;padding:1.2rem">
+      <div class="-hidden" style="background:linear-gradient(135deg,rgba(75,47,180,.35),rgba(45,27,105,.18));border:1px solid rgba(139,92,246,.35);border-radius:12px;padding:1.2rem">
         <div style="font-family:'DM Mono',monospace;font-size:.55rem;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);margin-bottom:.5rem">Monthly Contract</div>
-        <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:.88rem;color:#fff;margin-bottom:.35rem">IT Firm · Bailey Road Office</div>
-        <div style="font-size:.75rem;color:rgba(255,255,255,.5)">3 × Dzire · 90-day contract · Daily employee pick-up &amp; drop · GST monthly billing</div>
+        <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:.9rem;color:#fff;margin-bottom:.35rem">IT Firm · Bailey Road Office</div>
+        <div style="font-size:.76rem;color:rgba(255,255,255,.65)">3 × Dzire · 90-day contract · Daily employee pick-up &amp; drop · GST monthly billing</div>
       </div>
     </div>
 
     <!-- Customer Reviews -->
     <div class="reviews-grid">
-      <div class="review-card sr d1">
+      <div class="review-card">
         <div class="stars">★★★★★</div>
         <div class="review-text">"Booked Innova Crysta for our Rajgir family trip. Driver was polite, car was immaculate, and he waited patiently while we visited the temples. This is what a professional service feels like."</div>
         <div class="reviewer"><div class="reviewer-avatar">RK</div><div><div class="reviewer-name">Rahul Kumar</div><div class="reviewer-type">Family Trip — Patna to Rajgir</div></div></div>
       </div>
-      <div class="review-card sr d2">
+      <div class="review-card">
         <div class="stars">★★★★★</div>
         <div class="review-text">"3 AM airport pickup — driver was already waiting at arrivals with my name on a board. Car was clean, cool, and the driver didn't need GPS. That's the mark of a real professional service."</div>
         <div class="reviewer"><div class="reviewer-avatar">SM</div><div><div class="reviewer-name">Sanjay Mishra</div><div class="reviewer-type">Airport Transfer — JPIA Patna</div></div></div>
       </div>
-      <div class="review-card sr d3">
+      <div class="review-card">
         <div class="stars">★★★★★</div>
         <div class="review-text">"Our company has been on a 3-month monthly rental contract. Dedicated driver who knows our office timings, GST invoice every month, and a relationship manager who responds within minutes. Exactly what a business needs."</div>
         <div class="reviewer"><div class="reviewer-avatar">PS</div><div><div class="reviewer-name">Priya Singh</div><div class="reviewer-type">Corporate Monthly Contract · Patna</div></div></div>
       </div>
-      <div class="review-card sr d4">
+      <div class="review-card">
         <div class="stars">★★★★★</div>
         <div class="review-text">"Fortuner for our wedding baraat — decorated exactly as requested, driver was in formal attire, arrived 30 minutes early. Guests were impressed. Worth every rupee and then some."</div>
         <div class="reviewer"><div class="reviewer-avatar">AV</div><div><div class="reviewer-name">Amit Verma</div><div class="reviewer-type">Wedding Car Hire — Patna</div></div></div>
       </div>
-      <div class="review-card sr d5">
+      <div class="review-card">
         <div class="stars">★★★★★</div>
         <div class="review-text">"Patna to Gaya for pitru paksha. Driver knew exactly which ghats to go to, which routes to avoid, and was patient through the entire religious ceremony. Not just a driver — a genuine companion for the journey."</div>
         <div class="reviewer"><div class="reviewer-avatar">NJ</div><div><div class="reviewer-name">Neha Jaiswal</div><div class="reviewer-type">Patna to Gaya Pilgrimage</div></div></div>
       </div>
-      <div class="review-card sr d6">
+      <div class="review-card">
         <div class="stars">★★★★★</div>
         <div class="review-text">"5 executives travelling from JPIA to our Bailey Road office at 7 AM. Two Innovas, both on time, both drivers in business casuals. Our international guests were genuinely impressed by the professionalism."</div>
         <div class="reviewer"><div class="reviewer-avatar">DT</div><div><div class="reviewer-name">Deepak Tiwari</div><div class="reviewer-type">Corporate Airport Transfer · JPIA</div></div></div>
@@ -1614,13 +1689,13 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
 <!-- FAQ -->
 <section class="sec sec-dark" id="faq">
   <div class="mx">
-    <span class="section-label sr">Expert Guidance</span>
-    <h2 class="sec-title sr on-dark">What You Need to Know<br>Before Booking.</h2>
-    <div class="sec-line on-dark sr"></div>
-    <p class="sec-sub sr on-dark">Honest answers to the questions Patna's travellers ask most — so you can book with full confidence.</p>
+    <span class="section-label" style="color:rgba(255,255,255,.5)">Expert Guidance</span>
+    <h2 class="sec-title on-dark">What You Need to Know<br>Before Booking.</h2>
+    <div class="sec-line on-dark"></div>
+    <p class="sec-sub on-dark">Honest answers to the questions Patna's travellers ask most — so you can book with full confidence.</p>
     <div style="max-width:780px;margin-top:2rem">
 
-      <div class="faq-item sr">
+      <div class="faq-item">
         <div class="faq-q" onclick="tFaq(this)">
           <span>What makes your service more reliable than Ola or Rapido for outstation?</span>
           <span class="faq-icon">+</span>
@@ -1628,7 +1703,7 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
         <div class="faq-body">App-based cabs use surge pricing and assign the nearest available driver — not necessarily the most experienced one for your route. We assign a driver who has made that specific trip before, knows the NH and back roads, and is reachable on WhatsApp throughout. You also get a fixed fare upfront, a GST invoice, and a relationship manager — not a chatbot.</div>
       </div>
 
-      <div class="faq-item sr">
+      <div class="faq-item">
         <div class="faq-q" onclick="tFaq(this)">
           <span>How much does car rental cost in Patna, really?</span>
           <span class="faq-icon">+</span>
@@ -1636,7 +1711,7 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
         <div class="faq-body">For local use (8 hrs / 80 km), a Swift Dzire starts at ₹999 and an Innova Crysta at ₹2,200. Airport transfers start at ₹699. The real cost difference between us and app cabs becomes clear on outstation trips — our ₹12/km rate has no surge multiplier at odd hours, no cancellation fees, and no "driver is 40 km away" last-minute panic.</div>
       </div>
 
-      <div class="faq-item sr">
+      <div class="faq-item">
         <div class="faq-q" onclick="tFaq(this)">
           <span>How do I know the driver will actually show up on time?</span>
           <span class="faq-icon">+</span>
@@ -1644,7 +1719,7 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
         <div class="faq-body">We share your driver's name, photo, vehicle number, and WhatsApp contact 2 hours before pickup. For early-morning or airport bookings, the driver checks in with you the night before. Our on-time record across 500+ monthly trips is something we take personally — a late driver reflects on us, not just the booking.</div>
       </div>
 
-      <div class="faq-item sr">
+      <div class="faq-item">
         <div class="faq-q" onclick="tFaq(this)">
           <span>What is the Patna to Rajgir car rental experience like?</span>
           <span class="faq-icon">+</span>
@@ -1652,7 +1727,7 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
         <div class="faq-body">The ~100 km journey takes about 2.5 hours. We recommend a Swift Dzire for solo travellers (₹1,200) and the Innova Crysta for families (₹1,800). Our drivers on this route know temple timings, parking near Gridhrakuta Hill, and the best local dhabas for a quick stop. It is not just a ride — it is a guided journey.</div>
       </div>
 
-      <div class="faq-item sr">
+      <div class="faq-item">
         <div class="faq-q" onclick="tFaq(this)">
           <span>Can I get a GST invoice for my company's travel expenses?</span>
           <span class="faq-icon">+</span>
@@ -1660,7 +1735,7 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
         <div class="faq-body">Yes — every booking receives a GST-compliant invoice automatically. For corporate accounts on monthly contracts, we provide a consolidated monthly invoice with trip-wise breakdowns, suitable for expense reporting and reimbursement. Our GSTIN is provided at the time of booking confirmation.</div>
       </div>
 
-      <div class="faq-item sr">
+      <div class="faq-item">
         <div class="faq-q" onclick="tFaq(this)">
           <span>What is the monthly car rental price in Patna, and is it worth it?</span>
           <span class="faq-icon">+</span>
@@ -1668,7 +1743,7 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
         <div class="faq-body">Monthly car rental starts at ₹18,000/month for a Swift Dzire with a dedicated driver (up to 2,500 km). Compare that to: ₹999 × 22 working days = ₹21,978 for daily bookings — so the monthly plan saves you ~₹4,000/month while giving you a fixed driver who knows your schedule. For Innova, monthly is ₹36,000 vs ₹48,400 daily.</div>
       </div>
 
-      <div class="faq-item sr">
+      <div class="faq-item">
         <div class="faq-q" onclick="tFaq(this)">
           <span>How do I choose the right car for a wedding in Patna?</span>
           <span class="faq-icon">+</span>
@@ -1698,83 +1773,145 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
 
 <!-- FOOTER -->
 <footer>
-  <div class="footer-grid mx">
-    <div>
-      <div class="footer-brand">
-        <div class="footer-brand-mark">
-          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" width="20" height="20">
-            <path d="M5 11L6.5 6.5H17.5L19 11" stroke="white" stroke-width="1.6" stroke-linecap="round"/>
-            <rect x="3" y="11" width="18" height="7" rx="2" fill="white" opacity=".15" stroke="white" stroke-width="1.5"/>
-            <circle cx="7.5" cy="18.5" r="1.8" fill="white"/>
-            <circle cx="16.5" cy="18.5" r="1.8" fill="white"/>
-            <path d="M3 14h18" stroke="white" stroke-width="1.2" opacity=".5"/>
-          </svg>
+  <div class="mx">
+
+    <!-- Trust Bar -->
+    <div class="footer-trust-bar">
+      <div class="footer-trust-item">⭐ <strong>4.8★</strong> Rated Service</div>
+      <div class="footer-trust-dot"></div>
+      <div class="footer-trust-item">🚗 <strong>500+</strong> Trips Monthly</div>
+      <div class="footer-trust-dot"></div>
+      <div class="footer-trust-item">✅ <strong>GST</strong> Compliant</div>
+      <div class="footer-trust-dot"></div>
+      <div class="footer-trust-item">⏱ <strong>24/7</strong> Available</div>
+      <div class="footer-trust-dot"></div>
+      <div class="footer-trust-item">🔒 <strong>Zero</strong> Hidden Charges</div>
+      <div class="footer-trust-dot"></div>
+      <div class="footer-trust-item">📋 <strong>5+</strong> Years in Patna</div>
+    </div>
+
+    <!-- Main Grid -->
+    <div class="footer-grid">
+
+      <!-- Brand Column -->
+      <div>
+        <div class="footer-brand">
+          <div class="footer-brand-mark">
+            <svg viewBox="0 0 24 24" fill="none" width="20" height="20">
+              <path d="M5 11L6.5 6.5H17.5L19 11" stroke="white" stroke-width="1.6" stroke-linecap="round"/>
+              <rect x="3" y="11" width="18" height="7" rx="2" fill="white" opacity=".15" stroke="white" stroke-width="1.5"/>
+              <circle cx="7.5" cy="18.5" r="1.8" fill="white"/>
+              <circle cx="16.5" cy="18.5" r="1.8" fill="white"/>
+              <path d="M3 14h18" stroke="white" stroke-width="1.2" opacity=".5"/>
+            </svg>
+          </div>
+          <div class="footer-brand-words">
+            <div class="footer-brand-top">Ashu <span class="hl">Car Rental</span> Service</div>
+            <div class="footer-brand-sub">Car Rental Services · Patna, Bihar</div>
+          </div>
         </div>
-        <div class="footer-brand-words">
-          <div class="footer-brand-top">Ashu <span class="hl">Car Rental</span> Service</div>
-          <div class="footer-brand-sub">Car Rental Services · Patna, Bihar</div>
+        <div class="footer-tagline">Your trusted partner for reliable car hire across Patna and Bihar.<br>Professional drivers · Premium fleet · On-time, every time.</div>
+        <div class="footer-contact">
+          📞 <a href="tel:+916203334506">+91 62033 34506</a><br>
+          💬 <a href="https://wa.me/916203334506?text=Hi%2C%20I%20need%20a%20car%20rental%20in%20Patna" target="_blank">WhatsApp Us</a><br>
+          📍 Raja Bazar, Patna – 800014, Bihar<br>
+          ✉️ <a href="mailto:info@ashucars.in">info@ashucars.in</a><br>
+          ⏰ Open 24/7 · All Days
+        </div>
+        <div class="footer-badges">
+          <span class="footer-badge violet">GST Registered</span>
+          <span class="footer-badge green">Verified Drivers</span>
+          <span class="footer-badge orange">No Surge Pricing</span>
+        </div>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://wa.me/916203334506" target="_blank" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+          <a href="#" aria-label="Google Maps">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          </a>
         </div>
       </div>
-      <div class="footer-tagline">Ashu Car Rental Service — your trusted partner for car hire in Patna. Swift Dzire, Innova Crysta, Fortuner with professional drivers, 24/7 availability, and zero hidden charges.</div>
-      <div class="footer-contact">
-        📞 <a href="tel:+916203334506">+91 62033 34506</a><br>
-        💬 <a href="https://wa.me/916203334506" target="_blank">WhatsApp Us</a><br>
-        📍 Raja Bazar, Patna – 800014<br>
-        ⏰ 24/7 · All Days
+
+      <!-- Fleet -->
+      <div class="footer-col">
+        <div class="footer-col-title">Our Fleet</div>
+        <ul>
+          <li><a href="#fleet">Swift Dzire Rental</a></li>
+          <li><a href="#fleet">Honda City / Ciaz</a></li>
+          <li><a href="#fleet">Ertiga (7 Seater)</a></li>
+          <li><a href="#fleet">Innova Crysta Hire</a></li>
+          <li><a href="#fleet">Tempo Traveller</a></li>
+          <li><a href="#fleet">Fortuner Wedding Car</a></li>
+          <li><a href="#fleet">Self Drive Cars</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div class="footer-col">
+        <div class="footer-col-title">Services</div>
+        <ul>
+          <li><a href="#services">Patna Airport Transfer</a></li>
+          <li><a href="#services">Railway Station Pickup</a></li>
+          <li><a href="#services">Outstation Cabs</a></li>
+          <li><a href="#services">Monthly Car Rental</a></li>
+          <li><a href="#services">Wedding Car Hire</a></li>
+          <li><a href="#services">Corporate Cab Service</a></li>
+          <li><a href="#services">Self Drive Rental</a></li>
+          <li><a href="#services">Pilgrimage Tours</a></li>
+        </ul>
+      </div>
+
+      <!-- Routes -->
+      <div class="footer-col">
+        <div class="footer-col-title">Popular Routes</div>
+        <ul>
+          <li><a href="#routes">Patna → Rajgir · ₹1,200</a></li>
+          <li><a href="#routes">Patna → Gaya · ₹1,499</a></li>
+          <li><a href="#routes">Patna → Bodhgaya · ₹1,650</a></li>
+          <li><a href="#routes">Patna → Varanasi · ₹4,400</a></li>
+          <li><a href="#routes">Patna → Nalanda · ₹1,100</a></li>
+          <li><a href="#routes">Patna → Ranchi · ₹6,300</a></li>
+          <li><a href="#routes">Patna Airport Taxi · ₹699</a></li>
+        </ul>
+      </div>
+
+      <!-- Travel Guides -->
+      <div class="footer-col">
+        <div class="footer-col-title">Travel Guides</div>
+        <ul>
+          <li><a href="#">Top 5 Weekend Road Trips from Patna</a></li>
+          <li><a href="#">How to Choose a Wedding Car in Bihar</a></li>
+          <li><a href="#">Patna to Varanasi: The Road Guide</a></li>
+          <li><a href="#">Buddhist Circuit: Bodhgaya &amp; Nalanda</a></li>
+          <li><a href="#">Corporate Travel in Patna</a></li>
+          <li><a href="#">Monthly vs Daily Car Rental</a></li>
+          <li><a href="#">Innova vs Ertiga: Which to Choose?</a></li>
+        </ul>
+      </div>
+
+    </div><!-- /footer-grid -->
+
+    <!-- Bottom Bar -->
+    <div class="footer-bottom">
+      <div class="footer-copy">
+        © 2026 <span>Ashu Car Rental Service</span>, Patna, Bihar. All rights reserved.
+        &nbsp;·&nbsp; Reliable. Professional. On Time.
+      </div>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cancellation Policy</a>
+        <a href="#">Sitemap</a>
       </div>
     </div>
-    <div class="footer-col">
-      <div class="footer-col-title">Our Fleet</div>
-      <ul>
-        <li><a href="#">Swift Dzire Rental</a></li>
-        <li><a href="#">Innova Crysta Hire</a></li>
-        <li><a href="#">Tempo Traveller</a></li>
-        <li><a href="#">Fortuner Wedding Car</a></li>
-        <li><a href="#">Self Drive Cars</a></li>
-      </ul>
-    </div>
-    <div class="footer-col">
-      <div class="footer-col-title">Services</div>
-      <ul>
-        <li><a href="#">Airport Car Rental</a></li>
-        <li><a href="#">Railway Station Pickup</a></li>
-        <li><a href="#">Outstation Cabs</a></li>
-        <li><a href="#">Monthly Rental</a></li>
-        <li><a href="#">Wedding Car Hire</a></li>
-        <li><a href="#">Corporate Cab</a></li>
-      </ul>
-    </div>
-    <div class="footer-col">
-      <div class="footer-col-title">Popular Routes</div>
-      <ul>
-        <li><a href="#">Patna to Rajgir</a></li>
-        <li><a href="#">Patna to Gaya</a></li>
-        <li><a href="#">Patna to Bodhgaya</a></li>
-        <li><a href="#">Patna to Varanasi</a></li>
-        <li><a href="#">Patna Airport Taxi</a></li>
-        <li><a href="#">Patna to Nalanda</a></li>
-      </ul>
-    </div>
-    <!-- Blog / Travel Guides Column -->
-    <div class="footer-col">
-      <div class="footer-col-title">Travel Guides</div>
-      <ul>
-        <li><a href="#">Top 5 Weekend Road Trips from Patna</a></li>
-        <li><a href="#">How to Choose a Wedding Car in Bihar</a></li>
-        <li><a href="#">Patna to Varanasi: The Complete Road Guide</a></li>
-        <li><a href="#">Buddhist Circuit: Bodhgaya, Rajgir &amp; Nalanda</a></li>
-        <li><a href="#">Corporate Travel in Patna: What to Expect</a></li>
-        <li><a href="#">Monthly vs Daily Car Rental: What's Better?</a></li>
-      </ul>
-    </div>
-  </div>
-  <div class="footer-bottom mx">
-    <div class="footer-copy">© 2026 Ashu Car Rental Service, Patna. Reliable. Professional. On Time.</div>
-    <div class="footer-legal">
-      <a href="#">Privacy Policy</a>
-      <a href="#">Terms</a>
-      <a href="#">Sitemap</a>
-    </div>
+
   </div>
 </footer>
 
@@ -1838,11 +1975,6 @@ function toggleMobileMenu(){
 }
 
 /* ── Page Loader ── */
-window.addEventListener('load',()=>{
-  setTimeout(()=>{
-  },1900);
-});
-
 /* ── Scroll progress + nav shadow ── */
 window.addEventListener('scroll',()=>{
   const h=document.documentElement;
@@ -1870,36 +2002,18 @@ if(window.innerWidth>768){
   });
 }
 
-/* ── Scroll Reveal — IntersectionObserver ── */
+/* ── Scroll Reveal ── */
 const revObs=new IntersectionObserver(entries=>{
   entries.forEach(e=>{
     if(!e.isIntersecting) return;
-    const el=e.target;
-    el.classList.add('in');
-    const line=el.nextElementSibling;
+    e.target.classList.add('in');
+    const line=e.target.nextElementSibling;
     if(line&&line.classList.contains('sec-line')) line.classList.add('in');
-    revObs.unobserve(el);
+    revObs.unobserve(e.target);
   });
-},{threshold:.09,rootMargin:'0px 0px -36px 0px'});
-
-document.querySelectorAll('.sr').forEach(el=>{
-  if(!el.classList.contains('fade-left')&&!el.classList.contains('fade-right')&&!el.classList.contains('scale-in'))
-    el.classList.add('fade-up');
-  revObs.observe(el);
-});
+},{threshold:.06,rootMargin:'0px 0px -20px 0px'});
+document.querySelectorAll('.sr-hidden').forEach(el=>revObs.observe(el));
 document.querySelectorAll('.sec-line').forEach(el=>revObs.observe(el));
-
-/* Grid stagger observer */
-const gridObs=new IntersectionObserver(entries=>{
-  entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); gridObs.unobserve(e.target); } });
-},{threshold:.08});
-document.querySelectorAll('.sr-grid').forEach(el=>gridObs.observe(el));
-
-/* ── Word Reveal ── */
-document.querySelectorAll('.word-reveal').forEach(el=>{
-  el.innerHTML=el.textContent.trim().split(' ').map(w=>`<span>${w}&nbsp;</span>`).join('');
-  revObs.observe(el);
-});
 
 /* ── BBDO Parallax ── */
 if(!window.matchMedia('(prefers-reduced-motion:reduce)').matches && window.innerWidth>768){
@@ -2001,13 +2115,7 @@ const rs=document.createElement('style');
 rs.textContent='@keyframes rip-anim{to{transform:scale(1);opacity:0}}';
 document.head.appendChild(rs);
 
-/* ── Lazy load images ── */
-document.querySelectorAll('img[loading="lazy"]').forEach(img=>{
-  img.style.opacity='0';img.style.transition='opacity .4s ease';
-  const onLoad=()=>img.style.opacity='1';
-  if(img.complete) onLoad();
-  else img.addEventListener('load',onLoad);
-});
+
 </script>
 
 </body>
