@@ -200,13 +200,10 @@ nav.scrolled { box-shadow:0 4px 32px rgba(45,27,105,.1); }
   min-height:0;
   background:linear-gradient(140deg,#080614 0%,var(--violet) 55%,#4a1a8a 100%);
   position:relative;
-  display:grid;
-  grid-template-columns:1fr;
-  align-items:center;
-  max-width:800px;
+  display:block;
+  width:100%;
   overflow:hidden;
-  padding:4rem 2.5rem 3rem;
-  gap:2.5rem;
+  padding:4.5rem 2.5rem 3.5rem;
 }
 /* Dot grid texture */
 .hero::before {
@@ -227,7 +224,12 @@ nav.scrolled { box-shadow:0 4px 32px rgba(45,27,105,.1); }
   background:radial-gradient(circle,rgba(232,69,69,.22) 0%,transparent 65%);
   pointer-events:none;
 }
-.hero-left { position:relative; z-index:3; }
+.hero-left {
+  position:relative;
+  z-index:3;
+  max-width:720px;
+  margin:0 auto;
+}
 .hero-tag {
   display:inline-flex;align-items:center;gap:.5rem;
   background:rgba(255,255,255,.12);
@@ -264,9 +266,9 @@ nav.scrolled { box-shadow:0 4px 32px rgba(45,27,105,.1); }
 
 .hero-sub {
   font-size:1rem;
-  line-height:1.72;
-  color:rgba(255,255,255,.65);
-  max-width:420px;
+  line-height:1.7;
+  color:rgba(255,255,255,.7);
+  max-width:560px;
   margin-bottom:2rem;
   font-weight:400;
   animation:fadeUp .4s .15s both;
@@ -633,9 +635,9 @@ footer { background:var(--coal);padding:2rem 2.5rem 1.25rem;border-top:1px solid
 
   /* Booking bar */
   /* Hero */
-  .hero { grid-template-columns:1fr;padding:5rem 1.5rem 3rem;min-height:auto; }
+  .hero { padding:3.5rem 1.5rem 2.5rem; }
   .hero::before,.hero::after { opacity:.4; }
-  .hero-right { display:none; }
+
 
   /* Grids — 2 col */
   .fleet-grid          { grid-template-columns:repeat(2,1fr); }
@@ -671,6 +673,7 @@ footer { background:var(--coal);padding:2rem 2.5rem 1.25rem;border-top:1px solid
   /* Hero */
   .hero      { padding:3rem 1.25rem 2rem; }
   .hc-dots   { bottom:.85rem; }
+  .hero-left { max-width:100%; }
   .hero-tag  { font-size:.55rem; }
   .hero-sub  { font-size:.88rem; }
   .hero-actions { gap:.6rem; }
@@ -959,6 +962,7 @@ footer { background:var(--coal);padding:2rem 2.5rem 1.25rem;border-top:1px solid
 .hero-carousel {
   position:absolute;inset:0;z-index:0;
   overflow:hidden;pointer-events:none;
+  width:100%;height:100%;
 }
 .hc-slide {
   position:absolute;inset:0;
@@ -1085,8 +1089,8 @@ footer { background:var(--coal);padding:2rem 2.5rem 1.25rem;border-top:1px solid
 
 /* Hero stat row */
 .hero-stat-row {
-  display:flex;align-items:center;gap:1rem;
-  margin-top:1.2rem;padding:.75rem 1rem;
+  display:inline-flex;align-items:center;gap:1rem;
+  margin-top:1.25rem;padding:.7rem 1.1rem;
   background:rgba(255,255,255,.07);
   border:1px solid rgba(255,255,255,.12);
   border-radius:12px;backdrop-filter:blur(8px);
