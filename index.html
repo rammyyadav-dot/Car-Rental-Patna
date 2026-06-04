@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ashu Car Rental Service Patna | Reliable Car Hire | Airport, Outstation, Wedding</title>
-<meta name="description" content="Lowest price car rental in Patna — Swift Dzire from ₹999/day, Innova Crysta from ₹2,200/day. Airport pickup, outstation cabs, self-drive & monthly rentals. GST invoice. Book now on WhatsApp.">
+<meta name="description" content="Reliable car rental in Patna — Swift Dzire, Innova Crysta, Fortuner. Airport pickup, outstation cabs, self-drive & monthly rentals. GST invoice. Book on WhatsApp.">
 <meta name="keywords" content="cheapest car rental in patna, affordable car hire patna, patna car rental price list, low cost car rental patna, best budget car rental patna, patna taxi service lowest price, car rental patna airport, patna railway station car hire, outstation cab from patna affordable, patna to rajgir car rental price, patna to gaya taxi service cheap, local car rental in patna per day, self drive car rental patna cheap, monthly car rental patna price, luxury wedding car rental patna budget, 7 seater car rental patna price, swift dzire rental patna rates, innova crysta rental patna cheap, how much does car rental cost in patna, which is the cheapest car rental in patna, affordable car rental patna with driver, budget friendly outstation cabs patna">
-<meta property="og:title" content="Ashu Car Rental Service Patna — Trusted Car Hire from ₹999/day">
+<meta property="og:title" content="Ashu Car Rental Service Patna — Trusted & Reliable Car Hire">
 <meta property="og:description" content="Ashu Car Rental Service — Reliable car hire in Patna with expert drivers. Airport, outstation, wedding & monthly rentals. Book on WhatsApp +91 62033 34506.">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://ashucars.in/">
@@ -201,8 +201,9 @@ nav.scrolled { box-shadow:0 4px 32px rgba(45,27,105,.1); }
   background:linear-gradient(140deg,#080614 0%,var(--violet) 55%,#4a1a8a 100%);
   position:relative;
   display:grid;
-  grid-template-columns:1fr 1fr;
+  grid-template-columns:1fr;
   align-items:center;
+  max-width:800px;
   overflow:hidden;
   padding:5rem 2.5rem 4rem;
   gap:3rem;
@@ -297,35 +298,6 @@ nav.scrolled { box-shadow:0 4px 32px rgba(45,27,105,.1); }
 .trust-pill { display:flex;align-items:center;gap:.4rem;font-size:.72rem;color:rgba(255,255,255,.5); }
 .trust-pill .dot { width:6px;height:6px;border-radius:50%;background:var(--lime);flex-shrink:0; }
 
-/* Hero right — price cards */
-.hero-right {
-  position:relative;z-index:3;
-  display:flex;flex-direction:column;gap:.6rem;
-  animation:fadeUp .4s .12s both;
-}
-.price-card {
-  background:rgba(255,255,255,.08);
-  border:1px solid rgba(255,255,255,.14);
-  border-radius:14px;
-  padding:.85rem 1.1rem;
-  display:flex;align-items:center;justify-content:space-between;gap:.85rem;
-  transition:border-color .25s,background .25s,transform .25s;
-  cursor:pointer;
-  backdrop-filter:blur(16px);
-}
-.price-card:hover { border-color:rgba(232,69,69,.6);background:rgba(232,69,69,.08);transform:translateX(-4px); }
-.price-card.featured { border-color:var(--orange);background:rgba(232,69,69,.12); }
-.pc-icon { font-size:2rem;flex-shrink:0; }
-.pc-info { flex:1; }
-.pc-car { font-family:'Plus Jakarta Sans',sans-serif;font-size:1.05rem;font-weight:700;color:#fff;letter-spacing:-.01em; }
-.pc-tags { display:flex;gap:.35rem;flex-wrap:wrap;margin-top:.3rem; }
-.pc-tag { font-size:.6rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:.2rem .55rem;border-radius:4px;background:rgba(255,255,255,.12);color:rgba(255,255,255,.65); }
-.pc-price { text-align:right;flex-shrink:0; }
-.pc-from { font-size:.58rem;color:rgba(255,255,255,.4);letter-spacing:.06em;text-transform:uppercase; }
-.pc-amount { font-family:'Plus Jakarta Sans',sans-serif;font-size:1.55rem;font-weight:800;color:#ffb88a;line-height:1; }
-.pc-per { font-size:.6rem;color:rgba(255,255,255,.4); }
-.pc-badge { font-size:.56rem;background:var(--lime);color:#fff;padding:.15rem .45rem;border-radius:4px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin-top:.25rem;display:inline-block; }
-
 /* ── SECTION HELPERS ── */
 .sec { padding:4rem 2.5rem; max-width:100%; }
 .sec-white { background:var(--white); }
@@ -394,10 +366,6 @@ nav.scrolled { box-shadow:0 4px 32px rgba(45,27,105,.1); }
 .fleet-name { font-family:'Plus Jakarta Sans',sans-serif;font-size:1.3rem;font-weight:800;letter-spacing:-.02em;color:var(--coal); }
 .fleet-specs { display:flex;gap:.4rem;flex-wrap:wrap; }
 .spec { font-size:.65rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:.22rem .6rem;border-radius:4px;background:var(--mist);color:var(--slate);border:1px solid var(--border); }
-.fleet-price-row { display:flex;align-items:baseline;gap:.4rem; }
-.fp-from { font-size:.62rem;color:var(--slate);text-transform:uppercase;letter-spacing:.06em; }
-.fp-amount { font-family:'Plus Jakarta Sans',sans-serif;font-size:1.9rem;font-weight:800;color:var(--violet);line-height:1; }
-.fp-per { font-size:.68rem;color:var(--slate); }
 .fleet-cta {
   display:inline-flex;align-items:center;gap:.4rem;
   font-size:.75rem;font-weight:700;color:var(--violet);
@@ -406,20 +374,6 @@ nav.scrolled { box-shadow:0 4px 32px rgba(45,27,105,.1); }
   transition:background .2s,gap .2s;width:fit-content;
 }
 .fleet-card:hover .fleet-cta { background:var(--violet);color:#fff;gap:.7rem; }
-
-/* ── PRICE TABLE ── */
-.price-table { width:100%;border-collapse:collapse;font-size:.85rem; }
-.price-table th {
-  font-family:'DM Mono',monospace;font-size:.58rem;letter-spacing:.1em;
-  text-transform:uppercase;color:var(--violet);
-  padding:.9rem 1.25rem;text-align:left;
-  border-bottom:2px solid var(--violet-l);
-  background:var(--mist);
-}
-.price-table td { padding:.85rem 1.25rem;border-bottom:1px solid var(--border);color:var(--coal); }
-.price-table tr:hover td { background:rgba(45,27,105,.04); }
-.price-table tr td:last-child { font-family:'Plus Jakarta Sans',sans-serif;font-size:1.05rem;font-weight:700;color:var(--violet); }
-.badge-popular { background:var(--orange);color:#fff;font-size:.52rem;font-weight:800;padding:.15rem .45rem;border-radius:4px;letter-spacing:.05em;text-transform:uppercase;margin-left:.4rem; }
 
 /* ── ROUTES GRID ── */
 .routes-grid { display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem; }
@@ -431,9 +385,6 @@ nav.scrolled { box-shadow:0 4px 32px rgba(45,27,105,.1); }
 .route-from-to { font-family:'Plus Jakarta Sans',sans-serif;font-size:1.1rem;font-weight:800;letter-spacing:-.01em;margin-bottom:.45rem;color:var(--coal); }
 .route-arrow { color:var(--violet);margin:0 .3rem; }
 .route-meta { font-size:.75rem;color:var(--slate);margin-bottom:.6rem; }
-.route-price { font-family:'Plus Jakarta Sans',sans-serif;font-size:1.65rem;font-weight:800;color:var(--violet);line-height:1; }
-.route-price-label { font-size:.68rem;color:var(--slate);margin-top:.15rem; }
-
 /* ── WHY / SERVICES ── */
 .why-grid { display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1rem; }
 .why-item {
@@ -738,14 +689,7 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
 
   /* Images */
   .fleet-card-img { height:180px; }
-  .route-card-img { height:130px; }
-
-  /* Price table */
-  .price-table-wrap { overflow-x:auto;-webkit-overflow-scrolling:touch; }
-  .price-table      { min-width:560px;font-size:.78rem; }
-  .price-table th,.price-table td { padding:.65rem .85rem; }
-
-  /* CTA */
+  .route-card-img { height:130px; }/* CTA */
   .cta-actions { flex-direction:column;align-items:center; }
   .btn-wa,.btn-call { width:100%;max-width:320px;justify-content:center; }
 
@@ -840,13 +784,7 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
 
   /* Fleet */
   .fleet-card-img { height:140px; }
-  .fleet-name     { font-size:1.05rem; }
-
-  /* Price table — hide monthly col */
-  .price-table th:nth-child(5),
-  .price-table td:nth-child(5) { display:none; }
-
-  /* Stats */
+  .fleet-name     { font-size:1.05rem; }/* Stats */
   .stats-grid { grid-template-columns:repeat(2,1fr)!important; }
   .stat-num   { font-size:2rem!important; }
   .stat-label { font-size:.6rem!important; }
@@ -879,16 +817,9 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
   .hero-h1    { font-size:1.75rem; }
   .sec-title  { font-size:1.45rem; }
   .nav-logo-top { font-size:.72rem; }
-  .fleet-card-img { height:120px; }
-  .price-table  { min-width:460px; }
-  #wa-popup     { width:calc(100vw - 24px); }
+  .fleet-card-img { height:120px; }#wa-popup     { width:calc(100vw - 24px); }
   .stat-num     { font-size:1.75rem!important; }
-  .stats-grid   { gap:.75rem!important; }
-
-  /* Price table hide airport col too */
-  .price-table th:nth-child(4),
-  .price-table td:nth-child(4) { display:none; }
-}
+  .stats-grid   { gap:.75rem!important; }}
 
 /* ── iPhone safe area ── */
 @supports(padding:max(0px)){
@@ -1086,16 +1017,11 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
 
 /* ── Text readability upgrades ── */
 .fleet-card { color:var(--coal); }
-.fleet-name { font-size:1.2rem; }
-.price-table td,
-.price-table th { font-size:.88rem; }
-.why-desc { font-size:.82rem;line-height:1.72; }
+.fleet-name { font-size:1.2rem; }.why-desc { font-size:.82rem;line-height:1.72; }
 .sec-sub { font-size:.95rem; }
 .review-text { font-size:.85rem; }
 .faq-q { font-size:.92rem; }
 .route-meta { font-size:.78rem; }
-.route-price { font-size:1.8rem; }
-
 /* ── Section bg images ── */
 .sec-has-bg { position:relative;overflow:hidden; }
 .sec-has-bg::before {
@@ -1110,14 +1036,7 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
   background-image:url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1600&q=70&fit=crop&crop=center');
 }
 
-/* ── Price table enhanced readability ── */
-.price-table { background:#fff;border-radius:12px;overflow:hidden; }
-.price-table thead tr { background:#1a1b2e; }
-.price-table th { color:rgba(255,220,150,.9);background:#1a1b2e;font-size:.72rem;letter-spacing:.06em; }
-.price-table tbody tr:nth-child(even) td { background:var(--mist); }
-.price-table tr td:last-child { font-size:1.1rem;font-weight:800;color:var(--violet); }
-
-/* ── Hover micro-interaction on nav links ── */
+/* ── Price table enhanced readability ── *//* ── Hover micro-interaction on nav links ── */
 .nav-links a {
   position:relative;
 }
@@ -1156,8 +1075,8 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
 
 <!-- TOPBAR -->
 <div class="topbar">
-  ✅ Verified by 500+ Locals &nbsp;·&nbsp; Expert Drivers · GST Compliant · 24/7 Support &nbsp;·&nbsp;
-  <a href="https://wa.me/916203334506?text=Hi%2C%20I%20need%20a%20reliable%20car%20rental%20in%20Patna">Book a Trusted Ride →</a>
+  ✅ 500+ लोगों का भरोसा &nbsp;·&nbsp; Expert Drivers · GST Compliant · 24/7 सेवा उपलब्ध &nbsp;·&nbsp;
+  <a href="https://wa.me/916203334506?text=Hi%2C%20I%20need%20a%20reliable%20car%20rental%20in%20Patna">अभी बुक करें →</a>
 </div>
 
 <!-- NAV -->
@@ -1174,17 +1093,17 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
     </div>
     <div class="nav-logo-words">
       <div class="nav-logo-top">Ashu <span class="hl">Car Rental</span> Service</div>
-      <div class="nav-logo-sub">Car Rental Services · Patna, Bihar</div>
+      <div class="nav-logo-sub">कार रेंटल सेवाएं · पटना, बिहार</div>
     </div>
   </a>
   <ul class="nav-links">
-    <li><a href="#fleet">Fleet</a></li>
-    <li><a href="#prices">Prices</a></li>
-    <li><a href="#routes">Routes</a></li>
-    <li><a href="#services">Services</a></li>
-    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#fleet">गाड़ियाँ</a></li>
+    
+    <li><a href="#routes">रूट्स</a></li>
+    <li><a href="#services">सेवाएं</a></li>
+    <li><a href="#faq">सवाल-जवाब</a></li>
   </ul>
-  <button class="nav-cta" onclick="window.open('https://wa.me/916203334506?text=Hi%2C%20I%20need%20car%20rental%20in%20Patna','_blank')">Book Now</button>
+  <button class="nav-cta" onclick="window.open('https://wa.me/916203334506?text=Hi%2C%20I%20need%20car%20rental%20in%20Patna','_blank')">अभी बुक करें</button>
   <button id="nav-ham" onclick="toggleMobileMenu()" aria-label="Menu" style="display:none;background:none;border:none;cursor:pointer;padding:.4rem;flex-direction:column;gap:5px;justify-content:center;align-items:center">
     <span style="display:block;width:22px;height:2px;background:var(--coal);border-radius:2px;transition:all .25s"></span>
     <span style="display:block;width:22px;height:2px;background:var(--coal);border-radius:2px;transition:all .25s"></span>
@@ -1195,12 +1114,12 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
 <!-- MOBILE MENU -->
 <div id="mobile-menu" style="display:none;position:fixed;inset:0;background:rgba(255,255,255,.97);backdrop-filter:blur(20px);z-index:8999;flex-direction:column;align-items:center;justify-content:center;gap:0">
   <button onclick="toggleMobileMenu()" style="position:absolute;top:1.2rem;right:1.2rem;background:none;border:none;font-size:1.5rem;cursor:pointer;color:var(--coal)">✕</button>
-  <a href="#fleet"    onclick="toggleMobileMenu()" style="font-family:'Plus Jakarta Sans',sans-serif;font-size:1.8rem;font-weight:800;color:var(--coal);padding:1rem 2rem;letter-spacing:-.02em;transition:color .2s">Fleet</a>
-  <a href="#prices"   onclick="toggleMobileMenu()" style="font-family:'Plus Jakarta Sans',sans-serif;font-size:1.8rem;font-weight:800;color:var(--coal);padding:1rem 2rem;letter-spacing:-.02em;transition:color .2s">Prices</a>
-  <a href="#routes"   onclick="toggleMobileMenu()" style="font-family:'Plus Jakarta Sans',sans-serif;font-size:1.8rem;font-weight:800;color:var(--coal);padding:1rem 2rem;letter-spacing:-.02em;transition:color .2s">Routes</a>
-  <a href="#services" onclick="toggleMobileMenu()" style="font-family:'Plus Jakarta Sans',sans-serif;font-size:1.8rem;font-weight:800;color:var(--coal);padding:1rem 2rem;letter-spacing:-.02em;transition:color .2s">Services</a>
-  <a href="#faq"      onclick="toggleMobileMenu()" style="font-family:'Plus Jakarta Sans',sans-serif;font-size:1.8rem;font-weight:800;color:var(--coal);padding:1rem 2rem;letter-spacing:-.02em;transition:color .2s">FAQ</a>
-  <a href="https://wa.me/916203334506?text=Hi%2C%20I%20need%20car%20rental%20in%20Patna" target="_blank" style="margin-top:1rem;background:var(--violet);color:#fff;font-weight:700;font-size:.95rem;padding:.85rem 2.5rem;border-radius:10px;display:inline-flex;align-items:center;gap:.5rem">💬 Book on WhatsApp</a>
+  <a href="#fleet"    onclick="toggleMobileMenu()" style="font-family:'Plus Jakarta Sans',sans-serif;font-size:1.8rem;font-weight:800;color:var(--coal);padding:1rem 2rem;letter-spacing:-.02em;transition:color .2s">हमारी गाड़ियाँ</a>
+  
+  <a href="#routes"   onclick="toggleMobileMenu()" style="font-family:'Plus Jakarta Sans',sans-serif;font-size:1.8rem;font-weight:800;color:var(--coal);padding:1rem 2rem;letter-spacing:-.02em;transition:color .2s">आउटस्टेशन रूट</a>
+  <a href="#services" onclick="toggleMobileMenu()" style="font-family:'Plus Jakarta Sans',sans-serif;font-size:1.8rem;font-weight:800;color:var(--coal);padding:1rem 2rem;letter-spacing:-.02em;transition:color .2s">हमारी सेवाएं</a>
+  <a href="#faq"      onclick="toggleMobileMenu()" style="font-family:'Plus Jakarta Sans',sans-serif;font-size:1.8rem;font-weight:800;color:var(--coal);padding:1rem 2rem;letter-spacing:-.02em;transition:color .2s">सवाल-जवाब</a>
+  <a href="https://wa.me/916203334506?text=Hi%2C%20I%20need%20car%20rental%20in%20Patna" target="_blank" style="margin-top:1rem;background:var(--violet);color:#fff;font-weight:700;font-size:.95rem;padding:.85rem 2.5rem;border-radius:10px;display:inline-flex;align-items:center;gap:.5rem">💬 WhatsApp पर बुक करें</a>
   <a href="tel:+916203334506" style="margin-top:.75rem;color:var(--slate);font-size:.82rem;font-weight:600">📞 +91 62033 34506</a>
 </div>
 
@@ -1209,282 +1128,157 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
 <section class="hero" id="home">
   <div class="hero-bg-img" aria-hidden="true"></div>
   <div class="hero-left">
-    <div class="hero-tag">Bihar's Most Trusted Car Rental Service</div>
+    <div class="hero-tag">बिहार की सबसे भरोसेमंद कार रेंटल सेवा</div>
     <h1 class="hero-h1">
-      Patna's Trusted<br>Choice for
-      <em>Reliable Car Rentals.</em>
+      पटना की सबसे<br>विश्वसनीय
+      <em>कार रेंटल सेवा।</em>
     </h1>
     <p class="hero-sub">
-      Premium cars. Expert drivers. Unmatched value — whether you need
-      an airport transfer, an outstation journey, or a luxury wedding fleet.
-      Serving Patna &amp; Bihar since 2018.
+      प्रीमियम गाड़ियाँ। अनुभवी ड्राइवर। बेहतरीन कीमत — चाहे एयरपोर्ट ट्रांसफर हो,
+      आउटस्टेशन सफर हो, या शादी का शाही काफिला।
+      2018 से पटना और बिहार की सेवा में।
     </p>
     <div class="hero-actions">
       <button class="btn-orange" onclick="window.open('https://wa.me/916203334506?text=Hi%2C%20I%20need%20a%20reliable%20car%20rental%20in%20Patna','_blank')">
-        💬 Book on WhatsApp
+        💬 WhatsApp पर बुक करें
       </button>
-      <a href="tel:+916203334506" class="btn-ghost-w">📞 Call Now</a>
+      <a href="tel:+916203334506" class="btn-ghost-w">📞 अभी कॉल करें</a>
     </div>
     <div class="hero-trust">
-      <span class="trust-pill"><span class="dot"></span>Verified by 500+ Locals</span>
-      <span class="trust-pill"><span class="dot"></span>24/7 Support</span>
-      <span class="trust-pill"><span class="dot"></span>GST Compliant</span>
-      <span class="trust-pill"><span class="dot"></span>No Hidden Charges</span>
+      <span class="trust-pill"><span class="dot"></span>500+ लोगों ने भरोसा किया</span>
+      <span class="trust-pill"><span class="dot"></span>24/7 सपोर्ट उपलब्ध</span>
+      <span class="trust-pill"><span class="dot"></span>GST बिल मिलता है</span>
+      <span class="trust-pill"><span class="dot"></span>कोई छुपा चार्ज नहीं</span>
     </div>
   </div>
 
-  <div class="hero-right">
-    <div class="price-card featured">
-      <div class="pc-icon">🚗</div>
-      <div class="pc-info">
-        <div class="pc-car">Swift Dzire</div>
-        <div class="pc-tags"><span class="pc-tag">4 Seater</span><span class="pc-tag">AC</span><span class="pc-tag">Driver</span></div>
-      </div>
-      <div class="pc-price">
-        <div class="pc-from">from</div>
-        <div class="pc-amount">₹999</div>
-        <div class="pc-per">/day local</div>
-        <div class="pc-badge">Most Booked</div>
-      </div>
-    </div>
-    <div class="price-card">
-      <div class="pc-icon">🚙</div>
-      <div class="pc-info">
-        <div class="pc-car">Innova Crysta</div>
-        <div class="pc-tags"><span class="pc-tag">7 Seater</span><span class="pc-tag">AC</span><span class="pc-tag">Driver</span></div>
-      </div>
-      <div class="pc-price">
-        <div class="pc-from">from</div>
-        <div class="pc-amount">₹2,200</div>
-        <div class="pc-per">/day local</div>
-      </div>
-    </div>
-    <div class="price-card">
-      <div class="pc-icon">🚐</div>
-      <div class="pc-info">
-        <div class="pc-car">Tempo Traveller</div>
-        <div class="pc-tags"><span class="pc-tag">12 Seater</span><span class="pc-tag">Group</span></div>
-      </div>
-      <div class="pc-price">
-        <div class="pc-from">from</div>
-        <div class="pc-amount">₹3,500</div>
-        <div class="pc-per">/day local</div>
-      </div>
-    </div>
-    <div class="price-card">
-      <div class="pc-icon">🏎️</div>
-      <div class="pc-info">
-        <div class="pc-car">Fortuner / Crysta</div>
-        <div class="pc-tags"><span class="pc-tag">Wedding</span><span class="pc-tag">Luxury</span></div>
-      </div>
-      <div class="pc-price">
-        <div class="pc-from">from</div>
-        <div class="pc-amount">₹4,500</div>
-        <div class="pc-per">/day wedding</div>
-      </div>
-    </div>
-  </div>
 </section>
 
 <!-- FLEET -->
 <section class="sec sec-coal" id="fleet">
   <div class="mx">
-    <span class="section-label" style="color:rgba(255,255,255,.5)">Our Fleet</span>
-    <h2 class="sec-title on-dark">Choose by Journey,<br>Not Just Budget.</h2>
+    <span class="section-label" style="color:rgba(255,255,255,.5)">हमारी गाड़ियाँ</span>
+    <h2 class="sec-title on-dark">सफर के हिसाब से चुनें,<br>सिर्फ कीमत नहीं।</h2>
     <div class="sec-line"></div>
     <div class="veh-tabs">
-      <button class="veh-tab active">🚗 All Vehicles</button>
-      <button class="veh-tab">🚗 Sedan</button>
+      <button class="veh-tab active">🚗 सभी गाड़ियाँ</button>
+      <button class="veh-tab">🚗 सेडान</button>
       <button class="veh-tab">🚙 SUV / MUV</button>
-      <button class="veh-tab">🚐 Minivan</button>
-      <button class="veh-tab">🏎️ Prestige</button>
+      <button class="veh-tab">🚐 मिनीवैन</button>
+      <button class="veh-tab">🏎️ प्रेस्टिज</button>
     </div>
-    <p class="sec-sub on-dark">Every car arrives clean, on time, and with a background-verified driver who knows your route. We don't just rent cars — we deliver peace of mind.</p>
+    <p class="sec-sub on-dark">हर गाड़ी साफ-सुथरी, समय पर और एक अनुभवी ड्राइवर के साथ आती है। हम सिर्फ गाड़ी नहीं देते — मन की शांति देते हैं।</p>
     <div class="fleet-grid">
       <div class="fleet-card">
         <img class="fleet-card-img" src="https://images.unsplash.com/photo-1609521263047-f8f205293f24?w=600&h=340&fit=crop&q=90&crop=center" decoding="async" alt="Swift Dzire car rental Patna">
         <div class="fleet-img">🚗</div>
         <div class="fleet-name">Swift Dzire</div>
-        <div style="font-size:.7rem;font-weight:700;color:var(--violet);background:var(--violet-l);padding:.22rem .6rem;border-radius:4px;display:inline-block;margin-bottom:.4rem">✓ Best for Daily Commutes &amp; Solo Travel</div>
+        <div style="font-size:.7rem;font-weight:700;color:var(--violet);background:var(--violet-l);padding:.22rem .6rem;border-radius:4px;display:inline-block;margin-bottom:.4rem">✓ डेली कमूट और अकेले सफर के लिए</div>
         <div class="fleet-specs"><span class="spec">4 Seats</span><span class="spec">Sedan</span><span class="spec">AC</span><span class="spec">CNG/Petrol</span></div>
-        <div class="fleet-price-row"><span class="fp-from">from</span><span class="fp-amount">₹999</span><span class="fp-per">/day local</span></div>
-        <a href="https://wa.me/916203334506?text=Hi%2C%20I%20want%20to%20book%20Swift%20Dzire%20in%20Patna" target="_blank" class="fleet-cta">Book Now →</a>
+        <a href="https://wa.me/916203334506?text=Hi%2C%20I%20want%20to%20book%20Swift%20Dzire%20in%20Patna" target="_blank" class="fleet-cta">अभी बुक करें →</a>
       </div>
       <div class="fleet-card">
         <img class="fleet-card-img" src="https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=600&h=340&fit=crop&q=90&crop=center" decoding="async" alt="Honda City car rental Patna">
         <div class="fleet-img">🚗</div>
         <div class="fleet-name">Honda City / Ciaz</div>
-        <div style="font-size:.7rem;font-weight:700;color:var(--violet);background:var(--violet-l);padding:.22rem .6rem;border-radius:4px;display:inline-block;margin-bottom:.4rem">✓ Perfect for Business Travel</div>
+        <div style="font-size:.7rem;font-weight:700;color:var(--violet);background:var(--violet-l);padding:.22rem .6rem;border-radius:4px;display:inline-block;margin-bottom:.4rem">✓ बिज़नेस ट्रैवल के लिए परफेक्ट</div>
         <div class="fleet-specs"><span class="spec">4 Seats</span><span class="spec">Premium Sedan</span><span class="spec">AC</span></div>
-        <div class="fleet-price-row"><span class="fp-from">from</span><span class="fp-amount">₹1,400</span><span class="fp-per">/day local</span></div>
-        <a href="https://wa.me/916203334506?text=Hi%2C%20I%20want%20to%20book%20Honda%20City%20in%20Patna" target="_blank" class="fleet-cta">Book Now →</a>
+        <a href="https://wa.me/916203334506?text=Hi%2C%20I%20want%20to%20book%20Honda%20City%20in%20Patna" target="_blank" class="fleet-cta">अभी बुक करें →</a>
       </div>
       <div class="fleet-card">
         <img class="fleet-card-img" src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=600&h=340&fit=crop&q=90&crop=center" decoding="async" alt="Ertiga family car rental Patna">
         <div class="fleet-img">🚙</div>
         <div class="fleet-name">Ertiga</div>
-        <div style="font-size:.7rem;font-weight:700;color:var(--violet);background:var(--violet-l);padding:.22rem .6rem;border-radius:4px;display:inline-block;margin-bottom:.4rem">✓ Ideal for Family Weekend Getaways</div>
+        <div style="font-size:.7rem;font-weight:700;color:var(--violet);background:var(--violet-l);padding:.22rem .6rem;border-radius:4px;display:inline-block;margin-bottom:.4rem">✓ फैमिली वीकेंड ट्रिप के लिए बेस्ट</div>
         <div class="fleet-specs"><span class="spec">7 Seats</span><span class="spec">MUV</span><span class="spec">AC</span><span class="spec">Family</span></div>
-        <div class="fleet-price-row"><span class="fp-from">from</span><span class="fp-amount">₹1,800</span><span class="fp-per">/day local</span></div>
-        <a href="https://wa.me/916203334506?text=Hi%2C%20I%20want%20to%20book%20Ertiga%20in%20Patna" target="_blank" class="fleet-cta">Book Now →</a>
+        <a href="https://wa.me/916203334506?text=Hi%2C%20I%20want%20to%20book%20Ertiga%20in%20Patna" target="_blank" class="fleet-cta">अभी बुक करें →</a>
       </div>
       <div class="fleet-card">
         <img class="fleet-card-img" src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=600&h=340&fit=crop&q=90&crop=center" decoding="async" alt="Innova Crysta rental Patna">
         <div class="fleet-img">🚙</div>
         <div class="fleet-name">Innova Crysta</div>
-        <div style="font-size:.7rem;font-weight:700;color:var(--orange);background:rgba(232,69,69,.12);padding:.22rem .6rem;border-radius:4px;display:inline-block;margin-bottom:.4rem">★ Most Booked — Outstation &amp; Group Travel</div>
+        <div style="font-size:.7rem;font-weight:700;color:var(--orange);background:rgba(232,69,69,.12);padding:.22rem .6rem;border-radius:4px;display:inline-block;margin-bottom:.4rem">★ सबसे ज़्यादा बुक — आउटस्टेशन और ग्रुप ट्रिप</div>
         <div class="fleet-specs"><span class="spec">7 Seats</span><span class="spec">SUV</span><span class="spec">AC</span><span class="spec">Popular</span></div>
-        <div class="fleet-price-row"><span class="fp-from">from</span><span class="fp-amount">₹2,200</span><span class="fp-per">/day local</span></div>
-        <a href="https://wa.me/916203334506?text=Hi%2C%20I%20want%20to%20book%20Innova%20Crysta%20in%20Patna" target="_blank" class="fleet-cta">Book Now →</a>
+        <a href="https://wa.me/916203334506?text=Hi%2C%20I%20want%20to%20book%20Innova%20Crysta%20in%20Patna" target="_blank" class="fleet-cta">अभी बुक करें →</a>
       </div>
       <div class="fleet-card">
         <img class="fleet-card-img" src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=600&h=340&fit=crop&q=90&crop=center" decoding="async" alt="Tempo Traveller group rental Patna">
         <div class="fleet-img">🚐</div>
         <div class="fleet-name">Tempo Traveller</div>
-        <div style="font-size:.7rem;font-weight:700;color:var(--violet);background:var(--violet-l);padding:.22rem .6rem;border-radius:4px;display:inline-block;margin-bottom:.4rem">✓ Best for Group Tours &amp; Pilgrimages</div>
+        <div style="font-size:.7rem;font-weight:700;color:var(--violet);background:var(--violet-l);padding:.22rem .6rem;border-radius:4px;display:inline-block;margin-bottom:.4rem">✓ ग्रुप टूर और तीर्थयात्रा के लिए बेस्ट</div>
         <div class="fleet-specs"><span class="spec">12 Seats</span><span class="spec">Group Tour</span><span class="spec">AC</span></div>
-        <div class="fleet-price-row"><span class="fp-from">from</span><span class="fp-amount">₹3,500</span><span class="fp-per">/day local</span></div>
-        <a href="https://wa.me/916203334506?text=Hi%2C%20I%20want%20to%20book%20Tempo%20Traveller%20in%20Patna" target="_blank" class="fleet-cta">Book Now →</a>
+        <a href="https://wa.me/916203334506?text=Hi%2C%20I%20want%20to%20book%20Tempo%20Traveller%20in%20Patna" target="_blank" class="fleet-cta">अभी बुक करें →</a>
       </div>
       <div class="fleet-card">
         <img class="fleet-card-img" src="https://images.unsplash.com/photo-1563720223185-11003d516935?w=600&h=340&fit=crop&q=90&crop=center" decoding="async" alt="Fortuner luxury car rental Patna wedding">
         <div class="fleet-img">🏎️</div>
         <div class="fleet-name">Fortuner / Crysta Luxury</div>
-        <div style="font-size:.7rem;font-weight:700;color:var(--orange);background:rgba(232,69,69,.12);padding:.22rem .6rem;border-radius:4px;display:inline-block;margin-bottom:.4rem">★ Prestige — Weddings &amp; Corporate Events</div>
+        <div style="font-size:.7rem;font-weight:700;color:var(--orange);background:rgba(232,69,69,.12);padding:.22rem .6rem;border-radius:4px;display:inline-block;margin-bottom:.4rem">★ प्रेस्टिज — शादी और कॉर्पोरेट इवेंट्स</div>
         <div class="fleet-specs"><span class="spec">Wedding</span><span class="spec">Corporate</span><span class="spec">Premium</span></div>
-        <div class="fleet-price-row"><span class="fp-from">from</span><span class="fp-amount">₹4,500</span><span class="fp-per">/day</span></div>
-        <a href="https://wa.me/916203334506?text=Hi%2C%20I%20want%20to%20book%20Fortuner%20in%20Patna" target="_blank" class="fleet-cta">Book Now →</a>
+        <a href="https://wa.me/916203334506?text=Hi%2C%20I%20want%20to%20book%20Fortuner%20in%20Patna" target="_blank" class="fleet-cta">अभी बुक करें →</a>
       </div>
     </div>
 
     <!-- Prestige Collection Upsell -->
     <div style="margin-top:2rem;background:linear-gradient(135deg,rgba(45,27,105,.4),rgba(30,20,70,.65));border:1.5px solid rgba(139,92,246,.4);border-radius:16px;padding:2rem;display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap">
       <div>
-        <div style="font-family:'DM Mono',monospace;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);margin-bottom:.5rem">✦ Prestige Collection</div>
+        <div style="font-family:'DM Mono',monospace;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);margin-bottom:.5rem">✦ प्रेस्टिज कलेक्शन</div>
         <div style="font-family:'Plus Jakarta Sans',sans-serif;font-size:1.4rem;font-weight:800;color:#fff;letter-spacing:-.025em;margin-bottom:.4rem">Fortuner · Crysta GX · BMW 5 Series</div>
-        <div style="font-size:.82rem;color:rgba(255,255,255,.75);max-width:480px;line-height:1.65">For weddings, corporate delegations, and high-profile events — our luxury fleet comes fully cleaned, decorated on request, and driven by uniformed chauffeurs. GST invoice included.</div>
+        <div style="font-size:.82rem;color:rgba(255,255,255,.75);max-width:480px;line-height:1.65">शादी, कॉर्पोरेट डेलीगेशन और बड़े इवेंट्स के लिए — लग्ज़री गाड़ी, पूरी तरह साफ, सजी हुई, यूनिफॉर्म में चालक। GST बिल शामिल।</div>
       </div>
-      <a href="https://wa.me/916203334506?text=Hi%2C%20I%20need%20your%20Prestige%20Collection%20fleet%20for%20an%20event%20in%20Patna" target="_blank" style="background:var(--orange);color:#fff;font-weight:700;font-size:.82rem;padding:.88rem 1.8rem;border-radius:10px;white-space:nowrap;display:inline-flex;align-items:center;gap:.5rem;transition:background .2s" onmouseover="this.style.background='#ea6c0a'" onmouseout="this.style.background='var(--orange)'">Enquire About Prestige →</a>
+      <a href="https://wa.me/916203334506?text=Hi%2C%20I%20need%20your%20Prestige%20Collection%20fleet%20for%20an%20event%20in%20Patna" target="_blank" style="background:var(--orange);color:#fff;font-weight:700;font-size:.82rem;padding:.88rem 1.8rem;border-radius:10px;white-space:nowrap;display:inline-flex;align-items:center;gap:.5rem;transition:background .2s" onmouseover="this.style.background='#ea6c0a'" onmouseout="this.style.background='var(--orange)'">प्रेस्टिज के बारे में पूछें →</a>
     </div>
 
-  </div>
-</section>
-
-<!-- PRICE TABLE -->
-<section class="sec sec-dark" id="prices">
-  <div class="mx">
-    <span class="section-label" style="color:rgba(255,255,255,.55)">Patna Car Rental Price List</span>
-    <h2 class="sec-title on-dark">Transparent Pricing.<br>No Surprises.</h2>
-    <div class="sec-line on-dark"></div>
-    <p class="sec-sub on-dark">These are our standard rates for Patna local, outstation, and airport trips. All-inclusive — driver, fuel, toll not included for outstation.</p>
-
-    <div class="price-table-wrap" style="overflow-x:auto;border-radius:10px;border:1px solid rgba(255,255,255,.07);-webkit-overflow-scrolling:touch">
-      <table class="price-table">
-        <thead>
-          <tr>
-            <th>Vehicle</th>
-            <th>Seating</th>
-            <th>Local (8hr/80km)</th>
-            <th>Outstation /km</th>
-            <th>Airport Transfer</th>
-            <th>Monthly Rate</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Swift Dzire <span class="badge-popular">POPULAR</span></td>
-            <td>4</td><td>₹999</td><td>₹12/km</td><td>₹699</td><td>₹18,000</td>
-          </tr>
-          <tr>
-            <td>Honda City / Ciaz</td>
-            <td>4</td><td>₹1,400</td><td>₹14/km</td><td>₹999</td><td>₹24,000</td>
-          </tr>
-          <tr>
-            <td>Ertiga (7 seater)</td>
-            <td>7</td><td>₹1,800</td><td>₹16/km</td><td>₹1,200</td><td>₹28,000</td>
-          </tr>
-          <tr>
-            <td>Innova Crysta <span class="badge-popular">BEST VALUE</span></td>
-            <td>7</td><td>₹2,200</td><td>₹18/km</td><td>₹1,499</td><td>₹36,000</td>
-          </tr>
-          <tr>
-            <td>Tempo Traveller</td>
-            <td>12</td><td>₹3,500</td><td>₹22/km</td><td>₹2,500</td><td>₹55,000</td>
-          </tr>
-          <tr>
-            <td>Fortuner / Luxury</td>
-            <td>7</td><td>₹4,500</td><td>₹28/km</td><td>₹3,000</td><td>₹75,000</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-    <p style="font-size:.72rem;color:rgba(255,255,255,.5);margin-top:.75rem;">* Prices include driver charges. Fuel, tolls &amp; parking extra for outstation. GST applicable.</p>
   </div>
 </section>
 
 <!-- OUTSTATION ROUTES -->
 <section class="sec sec-light" id="routes">
   <div class="mx">
-    <span class="section-label">Outstation Cabs from Patna</span>
-    <h2 class="sec-title" style="color:var(--coal)">Popular Routes &<br>Affordable Rates</h2>
+    <span class="section-label">पटना से आउटस्टेशन कैब्स</span>
+    <h2 class="sec-title" style="color:var(--coal)">लोकप्रिय रूट &<br>किफायती किराया</h2>
     <div class="sec-line"></div>
-    <p class="sec-sub" style="color:var(--slate)">Budget-friendly outstation cabs from Patna to Rajgir, Gaya, Varanasi, Bodhgaya and more. One-way and round trip available.</p>
+    <p class="sec-sub" style="color:var(--slate)">पटना से राजगीर, गया, वाराणसी, बोधगया और भी कई जगहों के लिए किफायती कैब। वन-वे और राउंड ट्रिप दोनों उपलब्ध।</p>
     <div class="routes-grid">
       <div class="route-card">
         <img class="route-card-img" src="https://images.unsplash.com/photo-1609921212029-bb5a28e60960?w=500&h=260&fit=crop&q=90&crop=center" decoding="async" alt="Patna to Rajgir road">
         <div class="route-from-to">Patna <span class="route-arrow">→</span> Rajgir</div>
         <div class="route-meta">~100 km &nbsp;·&nbsp; ~2.5 hrs &nbsp;·&nbsp; Swift Dzire</div>
-        <div class="route-price">₹1,200</div>
-        <div class="route-price-label">One-way with driver</div>
       </div>
       <div class="route-card">
         <img class="route-card-img" src="https://images.unsplash.com/photo-1615461066841-6116e61058f4?w=500&h=260&fit=crop&q=90&crop=center" decoding="async" alt="Patna to Gaya road">
         <div class="route-from-to">Patna <span class="route-arrow">→</span> Gaya</div>
         <div class="route-meta">~120 km &nbsp;·&nbsp; ~3 hrs &nbsp;·&nbsp; Swift Dzire</div>
-        <div class="route-price">₹1,499</div>
-        <div class="route-price-label">One-way with driver</div>
       </div>
       <div class="route-card">
         <img class="route-card-img" src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=500&h=260&fit=crop&q=90&crop=center" decoding="async" alt="Patna to Bodhgaya">
         <div class="route-from-to">Patna <span class="route-arrow">→</span> Bodhgaya</div>
         <div class="route-meta">~135 km &nbsp;·&nbsp; ~3.5 hrs</div>
-        <div class="route-price">₹1,650</div>
-        <div class="route-price-label">One-way with driver</div>
       </div>
       <div class="route-card">
         <img class="route-card-img" src="https://images.unsplash.com/photo-1561361058-c24e021e2980?w=500&h=260&fit=crop&q=90&crop=center" decoding="async" alt="Patna to Varanasi highway">
         <div class="route-from-to">Patna <span class="route-arrow">→</span> Varanasi</div>
         <div class="route-meta">~245 km &nbsp;·&nbsp; ~5 hrs &nbsp;·&nbsp; Innova</div>
-        <div class="route-price">₹4,400</div>
-        <div class="route-price-label">One-way with driver</div>
       </div>
       <div class="route-card">
         <img class="route-card-img" src="https://images.unsplash.com/photo-1548013146-72479768bada?w=500&h=260&fit=crop&q=90&crop=center" decoding="async" alt="Patna to Nalanda ruins">
         <div class="route-from-to">Patna <span class="route-arrow">→</span> Nalanda</div>
         <div class="route-meta">~90 km &nbsp;·&nbsp; ~2 hrs</div>
-        <div class="route-price">₹1,100</div>
-        <div class="route-price-label">One-way with driver</div>
       </div>
       <div class="route-card">
         <img class="route-card-img" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=500&h=260&fit=crop&q=90&crop=center" decoding="async" alt="Patna to Muzaffarpur road">
         <div class="route-from-to">Patna <span class="route-arrow">→</span> Muzaffarpur</div>
         <div class="route-meta">~80 km &nbsp;·&nbsp; ~2 hrs</div>
-        <div class="route-price">₹999</div>
-        <div class="route-price-label">One-way with driver</div>
       </div>
       <div class="route-card">
         <img class="route-card-img" src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=500&h=260&fit=crop&q=90&crop=center" decoding="async" alt="Patna to Ranchi highway">
         <div class="route-from-to">Patna <span class="route-arrow">→</span> Ranchi</div>
         <div class="route-meta">~350 km &nbsp;·&nbsp; ~7 hrs &nbsp;·&nbsp; Innova</div>
-        <div class="route-price">₹6,300</div>
-        <div class="route-price-label">One-way with driver</div>
       </div>
       <div class="route-card">
         <img class="route-card-img" src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=500&h=260&fit=crop&q=90&crop=center" decoding="async" alt="Patna airport transfer">
         <div class="route-from-to">Patna Airport <span class="route-arrow">→</span> City</div>
-        <div class="route-meta">JPIA Airport · 24/7 Available</div>
-        <div class="route-price">₹699</div>
-        <div class="route-price-label">Airport transfer, Dzire</div>
+        <div class="route-meta">JPIA एयरपोर्ट · 24/7 उपलब्ध</div>
       </div>
     </div>
   </div>
@@ -1493,90 +1287,90 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
 <!-- SERVICES -->
 <section class="sec sec-light" id="services">
   <div class="mx">
-    <span class="section-label" style="color:var(--violet)">How We Serve You</span>
-    <h2 class="sec-title">Every Journey in Patna,<br>Handled with Care.</h2>
+    <span class="section-label" style="color:var(--violet)">हम आपकी कैसे मदद करते हैं</span>
+    <h2 class="sec-title">पटना का हर सफर,<br>पूरी ज़िम्मेदारी के साथ।</h2>
     <div class="sec-line"></div>
-    <p class="sec-sub">We are not just a cab booking service — we are your travel partner across Bihar. From a 3 AM airport pickup to a 30-day corporate contract, we show up on time, every time.</p>
+    <p class="sec-sub">हम सिर्फ कैब सेवा नहीं हैं — हम बिहार में आपके सफर के साथी हैं। सुबह 3 बजे एयरपोर्ट पिकअप से लेकर 30 दिन के कॉर्पोरेट कॉन्ट्रैक्ट तक, हम हमेशा समय पर।</p>
     <div class="why-grid">
       <div class="why-item">
         <div class="why-icon">✈️</div>
-        <div class="why-title">Patna Airport Transfer</div>
-        <div class="why-desc">Flight delayed? Driver waits. We monitor flight arrivals at JPIA and adjust pickup time automatically. Meet &amp; greet available. Swift Dzire from ₹699.</div>
+        <div class="why-title">पटना एयरपोर्ट ट्रांसफर</div>
+        <div class="why-desc">फ्लाइट लेट? ड्राइवर इंतज़ार करेगा। हम JPIA एयरपोर्ट पर फ्लाइट ट्रैक करते हैं। मीट &amp; ग्रीट उपलब्ध।</div>
       </div>
       <div class="why-item">
         <div class="why-icon">🚉</div>
-        <div class="why-title">Railway Station Pickup</div>
-        <div class="why-desc">Patna Junction, Rajendra Nagar, Patna Sahib — confirmed driver dispatched before your train arrives. No waiting at the gate in the dark.</div>
+        <div class="why-title">रेलवे स्टेशन पिकअप</div>
+        <div class="why-desc">पटना जंक्शन, राजेन्द्र नगर, पटना साहिब — ट्रेन आने से पहले ड्राइवर भेजा जाता है। अँधेरे में गेट पर इंतज़ार नहीं।</div>
       </div>
       <div class="why-item">
         <div class="why-icon">🛣️</div>
-        <div class="why-title">Outstation Cab Service</div>
-        <div class="why-desc">Patna to Rajgir, Gaya, Varanasi, Ranchi and beyond. Comfortable Innova Crysta recommended for journeys over 200 km — spacious, reliable, and worth every rupee.</div>
+        <div class="why-title">आउटस्टेशन कैब सेवा</div>
+        <div class="why-desc">पटना से राजगीर, गया, वाराणसी, रांची और आगे भी। 200km+ सफर के लिए Innova Crysta — आरामदेह, भरोसेमंद, हर पैसे की कीमत।</div>
       </div>
       <div class="why-item">
         <div class="why-icon">🔑</div>
-        <div class="why-title">Self Drive Car Rental</div>
-        <div class="why-desc">Prefer the wheel yourself? Drive a well-maintained Swift Dzire or Hyundai i20 across Patna. Valid DL required. From ₹799/day with insurance cover.</div>
+        <div class="why-title">सेल्फ ड्राइव कार रेंटल</div>
+        <div class="why-desc">खुद गाड़ी चलाना चाहते हैं? Swift Dzire या Hyundai i20 किराये पर लें। वैध DL ज़रूरी।</div>
       </div>
       <div class="why-item">
         <div class="why-icon">📅</div>
-        <div class="why-title">Monthly Car Rental</div>
-        <div class="why-desc">Our most popular plan for professionals relocating to Patna. Dedicated driver, fixed monthly billing, and zero hassle. From ₹18,000/month — less than a hire.</div>
+        <div class="why-title">मासिक कार किराया</div>
+        <div class="why-desc">पटना में नए आए प्रोफेशनल्स के लिए सबसे लोकप्रिय प्लान। डेडिकेटेड ड्राइवर, फिक्स्ड मासिक बिलिंग, कोई झंझट नहीं।</div>
       </div>
       <div class="why-item">
         <div class="why-icon">💍</div>
-        <div class="why-title">Wedding Car Rental</div>
-        <div class="why-desc">Your wedding deserves the best first impression. Decorated Fortuner, Crysta, or Audi — with a uniformed chauffeur for the baraat. Full-day packages available.</div>
+        <div class="why-title">शादी कार रेंटल</div>
+        <div class="why-desc">आपकी शादी को बेस्ट एंट्री का हक है। सजी हुई Fortuner, Crysta या Audi — बाराती काफिले के लिए यूनिफॉर्म में चालक। फुल-डे पैकेज उपलब्ध।</div>
       </div>
       <div class="why-item">
         <div class="why-icon">🕌</div>
-        <div class="why-title">Pilgrimage &amp; Tour Circuit</div>
-        <div class="why-desc">Buddhist circuit — Bodhgaya, Rajgir, Nalanda. Hindu pilgrimage — Gaya, Vishnupad Temple. Our drivers know these routes like locals, because they are.</div>
+        <div class="why-title">तीर्थयात्रा &amp; टूर सर्किट</div>
+        <div class="why-desc">बौद्ध सर्किट — बोधगया, राजगीर, नालंदा। हिंदू तीर्थ — गया, विष्णुपद मंदिर। हमारे ड्राइवर इन रास्तों को अपने गाँव की तरह जानते हैं।</div>
       </div>
       <div class="why-item">
         <div class="why-icon">🎓</div>
-        <div class="why-title">Student &amp; Family Transfers</div>
-        <div class="why-desc">Dropping your child to NIT Patna, Patna Medical College, or IIT? Safe, tracked, and on time. Monthly plans available for regular school runs too.</div>
+        <div class="why-title">छात्र &amp; परिवार ट्रांसफर</div>
+        <div class="why-desc">बच्चे को NIT पटना, PMCH या IIT भेजना है? सुरक्षित, ट्रैक्ड और समय पर। स्कूल रन के लिए भी मासिक प्लान उपलब्ध।</div>
       </div>
     </div>
 
     <!-- Corporate Solutions Block -->
     <div class="corp-grid" style="margin-top:2.5rem;background:#fff;border:1.5px solid var(--border);border-radius:16px;padding:2rem;display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center">
       <div>
-        <div style="font-family:'DM Mono',monospace;font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;color:var(--violet);margin-bottom:.65rem">Corporate Solutions</div>
-        <div style="font-family:'Plus Jakarta Sans',sans-serif;font-size:1.5rem;font-weight:800;color:var(--coal);letter-spacing:-.025em;margin-bottom:.75rem">Built for Patna's<br>Growing Businesses.</div>
-        <p style="font-size:.85rem;color:var(--slate);line-height:1.72;margin-bottom:1.25rem">Whether you're managing a team of 5 or 500 employees across Patna's business corridors — we offer fleet solutions that scale with your company.</p>
+        <div style="font-family:'DM Mono',monospace;font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;color:var(--violet);margin-bottom:.65rem">कॉर्पोरेट सॉल्यूशन</div>
+        <div style="font-family:'Plus Jakarta Sans',sans-serif;font-size:1.5rem;font-weight:800;color:var(--coal);letter-spacing:-.025em;margin-bottom:.75rem">पटना के बढ़ते<br>व्यवसायों के लिए।</div>
+        <p style="font-size:.85rem;color:var(--slate);line-height:1.72;margin-bottom:1.25rem">चाहे 5 कर्मचारी हों या 500 — पटना के हर बिज़नेस कॉरिडोर में हम आपके साथ हैं। कंपनी के साथ बढ़ने वाला फ्लीट सॉल्यूशन।</p>
         <ul style="list-style:none;display:flex;flex-direction:column;gap:.55rem">
-          <li style="font-size:.82rem;color:var(--coal);display:flex;align-items:center;gap:.55rem"><span style="color:var(--orange);font-weight:700">✓</span> Monthly billing with consolidated GST invoice</li>
-          <li style="font-size:.82rem;color:var(--coal);display:flex;align-items:center;gap:.55rem"><span style="color:var(--orange);font-weight:700">✓</span> Dedicated relationship manager for your account</li>
-          <li style="font-size:.82rem;color:var(--coal);display:flex;align-items:center;gap:.55rem"><span style="color:var(--orange);font-weight:700">✓</span> Airport &amp; inter-city transfers for visiting executives</li>
-          <li style="font-size:.82rem;color:var(--coal);display:flex;align-items:center;gap:.55rem"><span style="color:var(--orange);font-weight:700">✓</span> Priority dispatch — guaranteed vehicle in &lt;30 minutes</li>
-          <li style="font-size:.82rem;color:var(--coal);display:flex;align-items:center;gap:.55rem"><span style="color:var(--orange);font-weight:700">✓</span> Clean, uniformed drivers for client-facing trips</li>
+          <li style="font-size:.82rem;color:var(--coal);display:flex;align-items:center;gap:.55rem"><span style="color:var(--orange);font-weight:700">✓</span> एकत्रित GST बिल के साथ मासिक बिलिंग</li>
+          <li style="font-size:.82rem;color:var(--coal);display:flex;align-items:center;gap:.55rem"><span style="color:var(--orange);font-weight:700">✓</span> आपके अकाउंट के लिए डेडिकेटेड रिलेशनशिप मैनेजर</li>
+          <li style="font-size:.82rem;color:var(--coal);display:flex;align-items:center;gap:.55rem"><span style="color:var(--orange);font-weight:700">✓</span> विज़िटिंग एग्जीक्यूटिव के लिए एयरपोर्ट &amp; इंटर-सिटी ट्रांसफर</li>
+          <li style="font-size:.82rem;color:var(--coal);display:flex;align-items:center;gap:.55rem"><span style="color:var(--orange);font-weight:700">✓</span> प्राथमिकता डिस्पैच — 30 मिनट में गाड़ी की गारंटी</li>
+          <li style="font-size:.82rem;color:var(--coal);display:flex;align-items:center;gap:.55rem"><span style="color:var(--orange);font-weight:700">✓</span> क्लाइंट मीटिंग के लिए साफ-सुथरे यूनिफॉर्म ड्राइवर</li>
         </ul>
       </div>
       <div style="background:var(--mist);border-radius:12px;padding:1.75rem">
-        <div style="font-family:'Plus Jakarta Sans',sans-serif;font-size:.88rem;font-weight:700;color:var(--coal);margin-bottom:1rem">Talk to Our Corporate Team</div>
-        <p style="font-size:.78rem;color:var(--slate);line-height:1.65;margin-bottom:1.25rem">Get a custom fleet proposal for your Patna office within 4 hours. No commitment required.</p>
-        <a href="https://wa.me/916203334506?text=Hi%2C%20I%20need%20a%20corporate%20car%20rental%20solution%20for%20my%20Patna%20business" target="_blank" style="display:inline-flex;align-items:center;gap:.5rem;background:var(--violet);color:#fff;font-weight:700;font-size:.82rem;padding:.82rem 1.5rem;border-radius:9px;transition:background .2s" onmouseover="this.style.background='var(--violet-d)'" onmouseout="this.style.background='var(--violet)'">Request Corporate Quote →</a>
-        <div style="font-size:.68rem;color:var(--slate);margin-top:.85rem">Trusted by businesses on Bailey Road, Boring Road &amp; Kankarbagh.</div>
+        <div style="font-family:'Plus Jakarta Sans',sans-serif;font-size:.88rem;font-weight:700;color:var(--coal);margin-bottom:1rem">हमारी कॉर्पोरेट टीम से बात करें</div>
+        <p style="font-size:.78rem;color:var(--slate);line-height:1.65;margin-bottom:1.25rem">अपने पटना ऑफिस के लिए 4 घंटे में कस्टम फ्लीट प्रपोज़ल पाएं। कोई बाध्यता नहीं।</p>
+        <a href="https://wa.me/916203334506?text=Hi%2C%20I%20need%20a%20corporate%20car%20rental%20solution%20for%20my%20Patna%20business" target="_blank" style="display:inline-flex;align-items:center;gap:.5rem;background:var(--violet);color:#fff;font-weight:700;font-size:.82rem;padding:.82rem 1.5rem;border-radius:9px;transition:background .2s" onmouseover="this.style.background='var(--violet-d)'" onmouseout="this.style.background='var(--violet)'">कॉर्पोरेट कोटेशन लें →</a>
+        <div style="font-size:.68rem;color:var(--slate);margin-top:.85rem">बेली रोड, बोरिंग रोड और कंकड़बाग के व्यवसायों का भरोसा।</div>
       </div>
     </div>
 
     <!-- City Guide: Why Choose Our Patna to Varanasi Service -->
     <div style="margin-top:2rem">
-      <div style="font-family:'DM Mono',monospace;font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;color:var(--violet);margin-bottom:1rem">Why Choose Our Route Services</div>
+      <div style="font-family:'DM Mono',monospace;font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;color:var(--violet);margin-bottom:1rem">हमारा रूट सेवा क्यों चुनें</div>
       <div class="city-guides-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1rem">
         <div style="background:#fff;border:1.5px solid var(--border);border-radius:12px;padding:1.4rem">
-          <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:.95rem;color:var(--coal);margin-bottom:.5rem">Patna → Varanasi in the Innova Crysta</div>
-          <p style="font-size:.78rem;color:var(--slate);line-height:1.68">The 245 km journey to Varanasi takes 5 hours. We recommend the Innova Crysta — its higher ground clearance, captain seats, and superior suspension make NH-19 feel half the distance. Our driver halts at Buxar for chai on request.</p>
+          <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:.95rem;color:var(--coal);margin-bottom:.5rem">पटना → वाराणसी — Innova Crysta में</div>
+          <p style="font-size:.78rem;color:var(--slate);line-height:1.68">245 km का वाराणसी सफर लगभग 5 घंटे का है। Innova Crysta की ऊंची क्लियरेंस, कैप्टन सीट और बेहतरीन सस्पेंशन NH-19 को आधा महसूस कराती है। मांगने पर बक्सर में चाय का स्टॉप।</p>
         </div>
         <div style="background:#fff;border:1.5px solid var(--border);border-radius:12px;padding:1.4rem">
-          <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:.95rem;color:var(--coal);margin-bottom:.5rem">Patna → Rajgir: Buddhist Circuit Made Easy</div>
-          <p style="font-size:.78rem;color:var(--slate);line-height:1.68">Rajgir, Nalanda, and Bodhgaya can be covered in a single day with our 12-hour package. Our drivers double as informal guides, knowing temple timings, parking spots, and the best dhabas en route.</p>
+          <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:.95rem;color:var(--coal);margin-bottom:.5rem">पटना → राजगीर: बौद्ध सर्किट आसान है</div>
+          <p style="font-size:.78rem;color:var(--slate);line-height:1.68">राजगीर, नालंदा और बोधगया एक ही दिन में — हमारे 12-घंटे पैकेज से। हमारे ड्राइवर मंदिर का समय, पार्किंग और रास्ते के बेस्ट ढाबे जानते हैं।</p>
         </div>
         <div style="background:#fff;border:1.5px solid var(--border);border-radius:12px;padding:1.4rem">
-          <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:.95rem;color:var(--coal);margin-bottom:.5rem">Patna Airport: Why We're Better than Ola/Rapido</div>
-          <p style="font-size:.78rem;color:var(--slate);line-height:1.68">Surge pricing at 2 AM? Not with us. Fixed fare, driver waiting with nameplate, and a pre-cooled car — whether your flight lands at 6 AM or 11 PM. ₹699 flat, no surprises.</p>
+          <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:.95rem;color:var(--coal);margin-bottom:.5rem">पटना एयरपोर्ट: Ola/Rapido से बेहतर क्यों?</div>
+          <p style="font-size:.78rem;color:var(--slate);line-height:1.68">रात 2 बजे सर्ज प्राइसिंग? हमारे यहाँ नहीं। फिक्स्ड किराया, नेमप्लेट के साथ ड्राइवर, AC चालू गाड़ी — सुबह 6 हो या रात 11। कोई सरप्राइज़ नहीं।</p>
         </div>
       </div>
     </div>
@@ -1586,34 +1380,34 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
 <!-- WHY US -->
 <section class="sec sec-dark">
   <div class="mx">
-    <span class="section-label" style="color:rgba(255,255,255,.5)">By the Numbers</span>
-    <h2 class="sec-title on-dark">Trust Isn't Claimed.<br>It's Earned.</h2>
+    <span class="section-label" style="color:rgba(255,255,255,.5)">आंकड़े जो बोलते हैं</span>
+    <h2 class="sec-title on-dark">भरोसा कहा नहीं जाता,<br>कमाया जाता है।</h2>
     <div class="sec-line on-dark"></div>
-    <p class="sec-sub on-dark">Five years of showing up on time — before 2 AM airport runs, through monsoon roads, and across every highway in Bihar.</p>
+    <p class="sec-sub on-dark">पाँच साल की समय पर हाज़िरी — रात 2 बजे के एयरपोर्ट रन से, मानसून की सड़कों पर, बिहार के हर हाईवे पर।</p>
     <div class="stats-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1.5rem;margin-top:1.5rem">
       <div class="-hidden" style="text-align:center;padding:1.5rem;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px">
         <div class="stat-num" data-val="500+">500+</div>
-        <div class="stat-label">Verified Trips / Month</div>
+        <div class="stat-label">वेरिफाइड ट्रिप्स / महीना</div>
       </div>
       <div class="-hidden" style="text-align:center;padding:1.5rem;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px">
         <div class="stat-num" data-val="4.8★">4.8★</div>
-        <div class="stat-label">Average Customer Rating</div>
+        <div class="stat-label">औसत ग्राहक रेटिंग</div>
       </div>
       <div class="-hidden" style="text-align:center;padding:1.5rem;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px">
         <div class="stat-num" data-val="24/7">24/7</div>
-        <div class="stat-label">Support Available</div>
+        <div class="stat-label">सपोर्ट उपलब्ध</div>
       </div>
       <div class="-hidden" style="text-align:center;padding:1.5rem;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px">
         <div class="stat-num" data-val="0">0</div>
-        <div class="stat-label">Hidden Charges. Ever.</div>
+        <div class="stat-label">छुपे चार्ज। कभी नहीं।</div>
       </div>
       <div class="-hidden" style="text-align:center;padding:1.5rem;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px">
         <div class="stat-num" data-val="5+">5+</div>
-        <div class="stat-label">Years Serving Bihar</div>
+        <div class="stat-label">साल बिहार की सेवा में</div>
       </div>
       <div class="-hidden" style="text-align:center;padding:1.5rem;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px">
         <div class="stat-num">GST</div>
-        <div class="stat-label">Invoice on Every Booking</div>
+        <div class="stat-label">हर बुकिंग पर बिल</div>
       </div>
     </div>
   </div>
@@ -1622,31 +1416,31 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
 <!-- REVIEWS -->
 <section class="sec sec-coal">
   <div class="mx">
-    <span class="section-label" style="color:rgba(255,255,255,.5)">Social Proof</span>
-    <h2 class="sec-title on-dark">Real Trips.<br>Real Feedback.</h2>
+    <span class="section-label" style="color:rgba(255,255,255,.5)">हमारे ग्राहकों की बात</span>
+    <h2 class="sec-title on-dark">असली सफर।<br>असली अनुभव।</h2>
     <div class="sec-line"></div>
 
     <!-- Case Studies Strip -->
     <div class="case-studies-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin-bottom:1.75rem">
       <div class="-hidden" style="background:linear-gradient(135deg,rgba(75,47,180,.35),rgba(45,27,105,.18));border:1px solid rgba(139,92,246,.35);border-radius:12px;padding:1.2rem">
-        <div style="font-family:'DM Mono',monospace;font-size:.55rem;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);margin-bottom:.5rem">Recent Trip</div>
-        <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:.9rem;color:#fff;margin-bottom:.35rem">5 Executives · JPIA → Patna City</div>
-        <div style="font-size:.76rem;color:rgba(255,255,255,.65)">Innova Crysta · 6:45 AM arrival · 2 hrs service · GST invoice to HQ</div>
+        <div style="font-family:'DM Mono',monospace;font-size:.55rem;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);margin-bottom:.5rem">हाल का सफर</div>
+        <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:.9rem;color:#fff;margin-bottom:.35rem">5 अधिकारी · JPIA → Patna City</div>
+        <div style="font-size:.76rem;color:rgba(255,255,255,.65)">Innova Crysta · सुबह 6:45 · 2 घंटे सेवा · HQ को GST बिल</div>
       </div>
       <div class="-hidden" style="background:linear-gradient(135deg,rgba(75,47,180,.35),rgba(45,27,105,.18));border:1px solid rgba(139,92,246,.35);border-radius:12px;padding:1.2rem">
-        <div style="font-family:'DM Mono',monospace;font-size:.55rem;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);margin-bottom:.5rem">Recent Trip</div>
-        <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:.9rem;color:#fff;margin-bottom:.35rem">Wedding Baraat · Boring Road</div>
-        <div style="font-size:.76rem;color:rgba(255,255,255,.65)">2 × Fortuner decorated · Full day · Uniformed driver · On-time arrival</div>
+        <div style="font-family:'DM Mono',monospace;font-size:.55rem;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);margin-bottom:.5rem">हाल का सफर</div>
+        <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:.9rem;color:#fff;margin-bottom:.35rem">शादी की बारात · Boring Road</div>
+        <div style="font-size:.76rem;color:rgba(255,255,255,.65)">2 × सजी Fortuner · पूरा दिन · यूनिफॉर्म ड्राइवर · समय पर</div>
       </div>
       <div class="-hidden" style="background:linear-gradient(135deg,rgba(75,47,180,.35),rgba(45,27,105,.18));border:1px solid rgba(139,92,246,.35);border-radius:12px;padding:1.2rem">
-        <div style="font-family:'DM Mono',monospace;font-size:.55rem;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);margin-bottom:.5rem">Recent Trip</div>
-        <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:.9rem;color:#fff;margin-bottom:.35rem">Buddhist Circuit · 3-Day Tour</div>
-        <div style="font-size:.76rem;color:rgba(255,255,255,.65)">Bodhgaya · Rajgir · Nalanda · Tempo Traveller · 14 pilgrims · Hassle-free</div>
+        <div style="font-family:'DM Mono',monospace;font-size:.55rem;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);margin-bottom:.5rem">हाल का सफर</div>
+        <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:.9rem;color:#fff;margin-bottom:.35rem">बौद्ध सर्किट · 3-Day Tour</div>
+        <div style="font-size:.76rem;color:rgba(255,255,255,.65)">बोधगया · राजगीर · नालंदा · Tempo Traveller · 14 यात्री · बिना झंझट</div>
       </div>
       <div class="-hidden" style="background:linear-gradient(135deg,rgba(75,47,180,.35),rgba(45,27,105,.18));border:1px solid rgba(139,92,246,.35);border-radius:12px;padding:1.2rem">
-        <div style="font-family:'DM Mono',monospace;font-size:.55rem;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);margin-bottom:.5rem">Monthly Contract</div>
+        <div style="font-family:'DM Mono',monospace;font-size:.55rem;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);margin-bottom:.5rem">मासिक कॉन्ट्रैक्ट</div>
         <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:.9rem;color:#fff;margin-bottom:.35rem">IT Firm · Bailey Road Office</div>
-        <div style="font-size:.76rem;color:rgba(255,255,255,.65)">3 × Dzire · 90-day contract · Daily employee pick-up &amp; drop · GST monthly billing</div>
+        <div style="font-size:.76rem;color:rgba(255,255,255,.65)">3 × Dzire · 90 दिन कॉन्ट्रैक्ट · रोज़ कर्मचारी पिकअप-ड्रॉप · GST मासिक बिलिंग</div>
       </div>
     </div>
 
@@ -1654,33 +1448,33 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
     <div class="reviews-grid">
       <div class="review-card">
         <div class="stars">★★★★★</div>
-        <div class="review-text">"Booked Innova Crysta for our Rajgir family trip. Driver was polite, car was immaculate, and he waited patiently while we visited the temples. This is what a professional service feels like."</div>
-        <div class="reviewer"><div class="reviewer-avatar">RK</div><div><div class="reviewer-name">Rahul Kumar</div><div class="reviewer-type">Family Trip — Patna to Rajgir</div></div></div>
+        <div class="review-text">"राजगीर की फैमिली ट्रिप के लिए Innova Crysta बुक किया। ड्राइवर बेहद शालीन थे, गाड़ी एकदम साफ थी, मंदिर देखते वक्त धैर्य से इंतज़ार किया। यही होती है असली प्रोफेशनल सेवा।"</div>
+        <div class="reviewer"><div class="reviewer-avatar">RK</div><div><div class="reviewer-name">Rahul Kumar</div><div class="reviewer-type">फैमिली ट्रिप — पटना से राजगीर</div></div></div>
       </div>
       <div class="review-card">
         <div class="stars">★★★★★</div>
-        <div class="review-text">"3 AM airport pickup — driver was already waiting at arrivals with my name on a board. Car was clean, cool, and the driver didn't need GPS. That's the mark of a real professional service."</div>
-        <div class="reviewer"><div class="reviewer-avatar">SM</div><div><div class="reviewer-name">Sanjay Mishra</div><div class="reviewer-type">Airport Transfer — JPIA Patna</div></div></div>
+        <div class="review-text">"रात 3 बजे एयरपोर्ट पिकअप — ड्राइवर पहले से नेमबोर्ड लिए खड़े थे। गाड़ी ठंडी और साफ, ड्राइवर को GPS की ज़रूरत नहीं थी। यही पहचान है असली प्रोफेशनल की।"</div>
+        <div class="reviewer"><div class="reviewer-avatar">SM</div><div><div class="reviewer-name">Sanjay Mishra</div><div class="reviewer-type">एयरपोर्ट ट्रांसफर — JPIA पटना</div></div></div>
       </div>
       <div class="review-card">
         <div class="stars">★★★★★</div>
-        <div class="review-text">"Our company has been on a 3-month monthly rental contract. Dedicated driver who knows our office timings, GST invoice every month, and a relationship manager who responds within minutes. Exactly what a business needs."</div>
-        <div class="reviewer"><div class="reviewer-avatar">PS</div><div><div class="reviewer-name">Priya Singh</div><div class="reviewer-type">Corporate Monthly Contract · Patna</div></div></div>
+        <div class="review-text">"हमारी कंपनी 3 महीने से मासिक कॉन्ट्रैक्ट पर है। ऑफिस टाइमिंग जानने वाला डेडिकेटेड ड्राइवर, हर महीने GST बिल, और मिनटों में जवाब देने वाला रिलेशनशिप मैनेजर। बिज़नेस को यही चाहिए।"</div>
+        <div class="reviewer"><div class="reviewer-avatar">PS</div><div><div class="reviewer-name">Priya Singh</div><div class="reviewer-type">कॉर्पोरेट मासिक कॉन्ट्रैक्ट · पटना</div></div></div>
       </div>
       <div class="review-card">
         <div class="stars">★★★★★</div>
-        <div class="review-text">"Fortuner for our wedding baraat — decorated exactly as requested, driver was in formal attire, arrived 30 minutes early. Guests were impressed. Worth every rupee and then some."</div>
-        <div class="reviewer"><div class="reviewer-avatar">AV</div><div><div class="reviewer-name">Amit Verma</div><div class="reviewer-type">Wedding Car Hire — Patna</div></div></div>
+        <div class="review-text">"शादी की बारात के लिए Fortuner — बिल्कुल मांगे अनुसार सजाई, ड्राइवर फॉर्मल ड्रेस में, 30 मिनट पहले पहुंचे। मेहमान प्रभावित हुए। हर पैसा वसूल।"</div>
+        <div class="reviewer"><div class="reviewer-avatar">AV</div><div><div class="reviewer-name">Amit Verma</div><div class="reviewer-type">वेडिंग कार हायर — पटना</div></div></div>
       </div>
       <div class="review-card">
         <div class="stars">★★★★★</div>
-        <div class="review-text">"Patna to Gaya for pitru paksha. Driver knew exactly which ghats to go to, which routes to avoid, and was patient through the entire religious ceremony. Not just a driver — a genuine companion for the journey."</div>
-        <div class="reviewer"><div class="reviewer-avatar">NJ</div><div><div class="reviewer-name">Neha Jaiswal</div><div class="reviewer-type">Patna to Gaya Pilgrimage</div></div></div>
+        <div class="review-text">"पितृ पक्ष पर पटना से गया। ड्राइवर को पता था कौन से घाट जाना है, कौन से रास्ते से बचना है, पूरे धार्मिक अनुष्ठान में धैर्य रखा। सिर्फ ड्राइवर नहीं — सच्चे सफर के साथी।"</div>
+        <div class="reviewer"><div class="reviewer-avatar">NJ</div><div><div class="reviewer-name">Neha Jaiswal</div><div class="reviewer-type">पटना से गया तीर्थयात्रा</div></div></div>
       </div>
       <div class="review-card">
         <div class="stars">★★★★★</div>
-        <div class="review-text">"5 executives travelling from JPIA to our Bailey Road office at 7 AM. Two Innovas, both on time, both drivers in business casuals. Our international guests were genuinely impressed by the professionalism."</div>
-        <div class="reviewer"><div class="reviewer-avatar">DT</div><div><div class="reviewer-name">Deepak Tiwari</div><div class="reviewer-type">Corporate Airport Transfer · JPIA</div></div></div>
+        <div class="review-text">"सुबह 7 बजे JPIA से बेली रोड ऑफिस के लिए 5 अधिकारी। दो Innova, दोनों समय पर, दोनों ड्राइवर बिज़नेस कैजुअल में। हमारे विदेशी मेहमान सच में प्रभावित हुए।"</div>
+        <div class="reviewer"><div class="reviewer-avatar">DT</div><div><div class="reviewer-name">Deepak Tiwari</div><div class="reviewer-type">कॉर्पोरेट एयरपोर्ट ट्रांसफर · JPIA</div></div></div>
       </div>
     </div>
   </div>
@@ -1689,66 +1483,66 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
 <!-- FAQ -->
 <section class="sec sec-dark" id="faq">
   <div class="mx">
-    <span class="section-label" style="color:rgba(255,255,255,.5)">Expert Guidance</span>
-    <h2 class="sec-title on-dark">What You Need to Know<br>Before Booking.</h2>
+    <span class="section-label" style="color:rgba(255,255,255,.5)">अक्सर पूछे जाने वाले सवाल</span>
+    <h2 class="sec-title on-dark">बुकिंग से पहले<br>ये ज़रूर जानें।</h2>
     <div class="sec-line on-dark"></div>
-    <p class="sec-sub on-dark">Honest answers to the questions Patna's travellers ask most — so you can book with full confidence.</p>
+    <p class="sec-sub on-dark">पटना के यात्रियों के सबसे ज़्यादा पूछे जाने वाले सवालों के ईमानदार जवाब — ताकि आप पूरे भरोसे से बुक करें।</p>
     <div style="max-width:780px;margin-top:2rem">
 
       <div class="faq-item">
         <div class="faq-q" onclick="tFaq(this)">
-          <span>What makes your service more reliable than Ola or Rapido for outstation?</span>
+          <span>Ola या Rapido से आपकी सेवा आउटस्टेशन के लिए ज़्यादा भरोसेमंद क्यों है?</span>
           <span class="faq-icon">+</span>
         </div>
-        <div class="faq-body">App-based cabs use surge pricing and assign the nearest available driver — not necessarily the most experienced one for your route. We assign a driver who has made that specific trip before, knows the NH and back roads, and is reachable on WhatsApp throughout. You also get a fixed fare upfront, a GST invoice, and a relationship manager — not a chatbot.</div>
+        <div class="faq-body">ऐप-बेस्ड कैब सर्ज प्राइसिंग लगाती हैं और सबसे करीबी ड्राइवर भेजती हैं — ज़रूरी नहीं वो आपके रूट का अनुभवी हो। हम वही ड्राइवर भेजते हैं जो उस रूट पर पहले जा चुका हो, NH और बैकरोड जानता हो, और WhatsApp पर उपलब्ध रहे। साथ में फिक्स्ड किराया, GST बिल और रिलेशनशिप मैनेजर — कोई चैटबॉट नहीं।</div>
       </div>
 
       <div class="faq-item">
         <div class="faq-q" onclick="tFaq(this)">
-          <span>How much does car rental cost in Patna, really?</span>
+          <span>पटना में कार किराया असल में कितना है?</span>
           <span class="faq-icon">+</span>
         </div>
-        <div class="faq-body">For local use (8 hrs / 80 km), a Swift Dzire starts at ₹999 and an Innova Crysta at ₹2,200. Airport transfers start at ₹699. The real cost difference between us and app cabs becomes clear on outstation trips — our ₹12/km rate has no surge multiplier at odd hours, no cancellation fees, and no "driver is 40 km away" last-minute panic.</div>
+        <div class="faq-body">हमारी दरें किफायती और पारदर्शी हैं — लोकल, आउटस्टेशन और एयरपोर्ट ट्रांसफर सभी के लिए। कोई सर्ज मल्टीप्लायर नहीं, कोई कैंसलेशन फीस नहीं, और "ड्राइवर 40 km दूर है" वाली लास्ट-मिनट घबराहट नहीं। किराये की जानकारी के लिए WhatsApp करें।</div>
       </div>
 
       <div class="faq-item">
         <div class="faq-q" onclick="tFaq(this)">
-          <span>How do I know the driver will actually show up on time?</span>
+          <span>कैसे भरोसा करें कि ड्राइवर समय पर आएगा?</span>
           <span class="faq-icon">+</span>
         </div>
-        <div class="faq-body">We share your driver's name, photo, vehicle number, and WhatsApp contact 2 hours before pickup. For early-morning or airport bookings, the driver checks in with you the night before. Our on-time record across 500+ monthly trips is something we take personally — a late driver reflects on us, not just the booking.</div>
+        <div class="faq-body">पिकअप से 2 घंटे पहले ड्राइवर का नाम, फोटो, वाहन नंबर और WhatsApp नंबर शेयर किया जाता है। सुबह जल्दी या एयरपोर्ट बुकिंग के लिए ड्राइवर रात को भी चेक-इन करता है। 500+ मासिक ट्रिप में हमारा समय पर रिकॉर्ड — हम इसे व्यक्तिगत ज़िम्मेदारी मानते हैं।</div>
       </div>
 
       <div class="faq-item">
         <div class="faq-q" onclick="tFaq(this)">
-          <span>What is the Patna to Rajgir car rental experience like?</span>
+          <span>पटना से राजगीर कार किराये का अनुभव कैसा होता है?</span>
           <span class="faq-icon">+</span>
         </div>
-        <div class="faq-body">The ~100 km journey takes about 2.5 hours. We recommend a Swift Dzire for solo travellers (₹1,200) and the Innova Crysta for families (₹1,800). Our drivers on this route know temple timings, parking near Gridhrakuta Hill, and the best local dhabas for a quick stop. It is not just a ride — it is a guided journey.</div>
+        <div class="faq-body">लगभग 100 km का सफर 2.5 घंटे का है। अकेले के लिए Swift Dzire और परिवार के लिए Innova Crysta सबसे अच्छा विकल्प है। इस रूट के ड्राइवर मंदिर की टाइमिंग, गृद्धकूट पहाड़ी के पास पार्किंग और बेस्ट ढाबे जानते हैं। यह सिर्फ सवारी नहीं — एक गाइडेड सफर है।</div>
       </div>
 
       <div class="faq-item">
         <div class="faq-q" onclick="tFaq(this)">
-          <span>Can I get a GST invoice for my company's travel expenses?</span>
+          <span>क्या कंपनी के ट्रैवल खर्च पर GST बिल मिलेगा?</span>
           <span class="faq-icon">+</span>
         </div>
-        <div class="faq-body">Yes — every booking receives a GST-compliant invoice automatically. For corporate accounts on monthly contracts, we provide a consolidated monthly invoice with trip-wise breakdowns, suitable for expense reporting and reimbursement. Our GSTIN is provided at the time of booking confirmation.</div>
+        <div class="faq-body">हाँ — हर बुकिंग पर GST-कम्प्लायंट बिल अपने आप मिलता है। मासिक कॉन्ट्रैक्ट पर कॉर्पोरेट अकाउंट को ट्रिप-वाइज ब्रेकडाउन के साथ कंसोलिडेटेड बिल मिलता है। बुकिंग कन्फर्मेशन पर हमारा GSTIN भी दिया जाता है।</div>
       </div>
 
       <div class="faq-item">
         <div class="faq-q" onclick="tFaq(this)">
-          <span>What is the monthly car rental price in Patna, and is it worth it?</span>
+          <span>पटना में मासिक कार किराया क्या है और क्या यह फायदेमंद है?</span>
           <span class="faq-icon">+</span>
         </div>
-        <div class="faq-body">Monthly car rental starts at ₹18,000/month for a Swift Dzire with a dedicated driver (up to 2,500 km). Compare that to: ₹999 × 22 working days = ₹21,978 for daily bookings — so the monthly plan saves you ~₹4,000/month while giving you a fixed driver who knows your schedule. For Innova, monthly is ₹36,000 vs ₹48,400 daily.</div>
+        <div class="faq-body">मासिक प्लान में Swift Dzire के साथ डेडिकेटेड ड्राइवर मिलता है — डेली बुकिंग के मुकाबले काफी बचत होती है। साथ में एक फिक्स्ड ड्राइवर जो आपका शेड्यूल जाने। Innova के लिए भी मासिक प्लान उपलब्ध है।</div>
       </div>
 
       <div class="faq-item">
         <div class="faq-q" onclick="tFaq(this)">
-          <span>How do I choose the right car for a wedding in Patna?</span>
+          <span>पटना में शादी के लिए सही गाड़ी कैसे चुनें?</span>
           <span class="faq-icon">+</span>
         </div>
-        <div class="faq-body">For the groom's baraat, a decorated Fortuner or Crysta GX creates the right impact (from ₹4,500/day). For ferrying guests between venues, the Ertiga or Innova (7-seaters) are most practical. For multi-day weddings, we offer full-event fleet packages with dedicated coordinator — WhatsApp us with your wedding date and guest count for a custom quote.</div>
+        <div class="faq-body">दूल्हे की बारात के लिए सजी Fortuner या Crysta GX। मेहमानों को लाने-ले जाने के लिए Ertiga या Innova (7-सीटर)। बहु-दिवसीय शादी के लिए फुल-इवेंट फ्लीट पैकेज — तारीख और मेहमानों की संख्या के साथ WhatsApp करें।</div>
       </div>
 
     </div>
@@ -1757,16 +1551,16 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
 
 <!-- CTA -->
 <div class="cta-sec">
-  <h2 class="cta-h2">Bihar's Most Trusted<br><em>Car Rental Service.</em><br>Book in 2 Minutes.</h2>
-  <p class="cta-sub">WhatsApp your pickup details and get a confirmed driver, fare, and vehicle details — in under 2 minutes. No app. No surge. No surprises.</p>
+  <h2 class="cta-h2">बिहार की सबसे भरोसेमंद<br><em>कार रेंटल सेवा।</em><br>2 मिनट में बुक करें।</h2>
+  <p class="cta-sub">अपना पिकअप WhatsApp करें और 2 मिनट में पाएं — कन्फर्म ड्राइवर, किराया और गाड़ी की डिटेल। कोई ऐप नहीं। कोई सर्ज नहीं। कोई सरप्राइज़ नहीं।</p>
   <div class="cta-actions">
     <a href="https://wa.me/916203334506?text=Hi%2C%20I%20need%20a%20reliable%20car%20rental%20in%20Patna" target="_blank" class="btn-wa">
       <svg viewBox="0 0 24 24" fill="white" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-      Book on WhatsApp
+      WhatsApp पर बुक करें
     </a>
     <a href="tel:+916203334506" class="btn-call">📞 +91 62033 34506</a>
   </div>
-  <div style="margin-top:1.5rem;font-size:.72rem;color:rgba(255,255,255,.25);position:relative;z-index:1">✅ Verified by 500+ Locals &nbsp;·&nbsp; 4.8★ Rated &nbsp;·&nbsp; GST Compliant &nbsp;·&nbsp; No Hidden Charges</div>
+  <div style="margin-top:1.5rem;font-size:.72rem;color:rgba(255,255,255,.25);position:relative;z-index:1">✅ 500+ लोगों का भरोसा &nbsp;·&nbsp; 4.8★ रेटिंग &nbsp;·&nbsp; GST बिल &nbsp;·&nbsp; कोई छुपा चार्ज नहीं</div>
 </div>
   <div style="margin-top:1.5rem;font-size:.72rem;color:rgba(255,255,255,.25)">📍 Serving Patna, Gaya, Rajgir, Nalanda, Varanasi & all of Bihar</div>
 </div>
@@ -1777,17 +1571,17 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
 
     <!-- Trust Bar -->
     <div class="footer-trust-bar">
-      <div class="footer-trust-item">⭐ <strong>4.8★</strong> Rated Service</div>
+      <div class="footer-trust-item">⭐ <strong>4.8★</strong> रेटिंग</div>
       <div class="footer-trust-dot"></div>
-      <div class="footer-trust-item">🚗 <strong>500+</strong> Trips Monthly</div>
+      <div class="footer-trust-item">🚗 <strong>500+</strong> ट्रिप्स मासिक</div>
       <div class="footer-trust-dot"></div>
-      <div class="footer-trust-item">✅ <strong>GST</strong> Compliant</div>
+      <div class="footer-trust-item">✅ <strong>GST</strong> बिल मिलता है</div>
       <div class="footer-trust-dot"></div>
-      <div class="footer-trust-item">⏱ <strong>24/7</strong> Available</div>
+      <div class="footer-trust-item">⏱ <strong>24/7</strong> उपलब्ध</div>
       <div class="footer-trust-dot"></div>
-      <div class="footer-trust-item">🔒 <strong>Zero</strong> Hidden Charges</div>
+      <div class="footer-trust-item">🔒 <strong>शून्य</strong> छुपे चार्ज</div>
       <div class="footer-trust-dot"></div>
-      <div class="footer-trust-item">📋 <strong>5+</strong> Years in Patna</div>
+      <div class="footer-trust-item">📋 <strong>5+</strong> साल पटना में</div>
     </div>
 
     <!-- Main Grid -->
@@ -1841,58 +1635,58 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
 
       <!-- Fleet -->
       <div class="footer-col">
-        <div class="footer-col-title">Our Fleet</div>
+        <div class="footer-col-title">हमारी गाड़ियाँ</div>
         <ul>
-          <li><a href="#fleet">Swift Dzire Rental</a></li>
+          <li><a href="#fleet">Swift Dzire किराया</a></li>
           <li><a href="#fleet">Honda City / Ciaz</a></li>
-          <li><a href="#fleet">Ertiga (7 Seater)</a></li>
-          <li><a href="#fleet">Innova Crysta Hire</a></li>
+          <li><a href="#fleet">Ertiga (7 सीटर)</a></li>
+          <li><a href="#fleet">Innova Crysta हायर</a></li>
           <li><a href="#fleet">Tempo Traveller</a></li>
-          <li><a href="#fleet">Fortuner Wedding Car</a></li>
-          <li><a href="#fleet">Self Drive Cars</a></li>
+          <li><a href="#fleet">Fortuner वेडिंग कार</a></li>
+          <li><a href="#fleet">सेल्फ ड्राइव कार</a></li>
         </ul>
       </div>
 
       <!-- Services -->
       <div class="footer-col">
-        <div class="footer-col-title">Services</div>
+        <div class="footer-col-title">सेवाएं</div>
         <ul>
-          <li><a href="#services">Patna Airport Transfer</a></li>
-          <li><a href="#services">Railway Station Pickup</a></li>
-          <li><a href="#services">Outstation Cabs</a></li>
-          <li><a href="#services">Monthly Car Rental</a></li>
-          <li><a href="#services">Wedding Car Hire</a></li>
-          <li><a href="#services">Corporate Cab Service</a></li>
-          <li><a href="#services">Self Drive Rental</a></li>
-          <li><a href="#services">Pilgrimage Tours</a></li>
+          <li><a href="#services">पटना एयरपोर्ट ट्रांसफर</a></li>
+          <li><a href="#services">रेलवे स्टेशन पिकअप</a></li>
+          <li><a href="#services">आउटस्टेशन कैब्स</a></li>
+          <li><a href="#services">मासिक कार किराया</a></li>
+          <li><a href="#services">शादी कार हायर</a></li>
+          <li><a href="#services">कॉर्पोरेट कैब सेवा</a></li>
+          <li><a href="#services">सेल्फ ड्राइव किराया</a></li>
+          <li><a href="#services">तीर्थयात्रा टूर</a></li>
         </ul>
       </div>
 
       <!-- Routes -->
       <div class="footer-col">
-        <div class="footer-col-title">Popular Routes</div>
+        <div class="footer-col-title">लोकप्रिय रूट</div>
         <ul>
-          <li><a href="#routes">Patna → Rajgir · ₹1,200</a></li>
-          <li><a href="#routes">Patna → Gaya · ₹1,499</a></li>
-          <li><a href="#routes">Patna → Bodhgaya · ₹1,650</a></li>
-          <li><a href="#routes">Patna → Varanasi · ₹4,400</a></li>
-          <li><a href="#routes">Patna → Nalanda · ₹1,100</a></li>
-          <li><a href="#routes">Patna → Ranchi · ₹6,300</a></li>
-          <li><a href="#routes">Patna Airport Taxi · ₹699</a></li>
+          <li><a href="#routes">Patna → Rajgir</a></li>
+          <li><a href="#routes">Patna → Gaya</a></li>
+          <li><a href="#routes">Patna → Bodhgaya</a></li>
+          <li><a href="#routes">Patna → Varanasi</a></li>
+          <li><a href="#routes">Patna → Nalanda</a></li>
+          <li><a href="#routes">Patna → Ranchi</a></li>
+          <li><a href="#routes">Patna Airport Taxi</a></li>
         </ul>
       </div>
 
       <!-- Travel Guides -->
       <div class="footer-col">
-        <div class="footer-col-title">Travel Guides</div>
+        <div class="footer-col-title">ट्रैवल गाइड</div>
         <ul>
-          <li><a href="#">Top 5 Weekend Road Trips from Patna</a></li>
-          <li><a href="#">How to Choose a Wedding Car in Bihar</a></li>
-          <li><a href="#">Patna to Varanasi: The Road Guide</a></li>
+          <li><a href="#">पटना से टॉप 5 वीकेंड रोड ट्रिप्स</a></li>
+          <li><a href="#">बिहार में शादी की गाड़ी कैसे चुनें</a></li>
+          <li><a href="#">पटना से वाराणसी: पूरा रोड गाइड</a></li>
           <li><a href="#">Buddhist Circuit: Bodhgaya &amp; Nalanda</a></li>
-          <li><a href="#">Corporate Travel in Patna</a></li>
-          <li><a href="#">Monthly vs Daily Car Rental</a></li>
-          <li><a href="#">Innova vs Ertiga: Which to Choose?</a></li>
+          <li><a href="#">पटना में कॉर्पोरेट ट्रैवल</a></li>
+          <li><a href="#">मासिक vs डेली कार किराया</a></li>
+          <li><a href="#">Innova vs Ertiga: कौन सा चुनें?</a></li>
         </ul>
       </div>
 
@@ -1901,14 +1695,14 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
     <!-- Bottom Bar -->
     <div class="footer-bottom">
       <div class="footer-copy">
-        © 2026 <span>Ashu Car Rental Service</span>, Patna, Bihar. All rights reserved.
-        &nbsp;·&nbsp; Reliable. Professional. On Time.
+        © 2026 <span>Ashu Car Rental Service</span>, पटना, बिहार। सर्वाधिकार सुरक्षित।
+        &nbsp;·&nbsp; भरोसेमंद। प्रोफेशनल। समय पर।
       </div>
       <div class="footer-legal">
-        <a href="#">Privacy Policy</a>
-        <a href="#">Terms of Service</a>
-        <a href="#">Cancellation Policy</a>
-        <a href="#">Sitemap</a>
+        <a href="#">गोपनीयता नीति</a>
+        <a href="#">सेवा शर्तें</a>
+        <a href="#">रद्दीकरण नीति</a>
+        <a href="#">साइटमैप</a>
       </div>
     </div>
 
@@ -1918,7 +1712,7 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
 <!-- SEO BLOCK -->
 <div class="seo-block" aria-hidden="true">
   <h2>Cheapest Car Rental in Patna Bihar</h2>
-  <p>Ashu Car Rental Service is the most affordable car rental service in Patna, Bihar. We offer the lowest car rental prices — Swift Dzire from ₹999/day, Innova Crysta from ₹2,200/day. Services include car rental Patna airport, Patna railway station car hire, outstation cab from Patna, Patna to Rajgir car rental, Patna to Gaya taxi service cheap, local car rental in Patna per day, self drive car rental Patna cheap, monthly car rental Patna price, luxury wedding car rental Patna budget, 7 seater car rental Patna price. We answer: how much does car rental cost in Patna, which is the cheapest car rental in Patna, affordable car rental Patna with driver, and budget friendly outstation cabs Patna.</p>
+  <p>Ashu Car Rental Service is the most affordable car rental service in Patna, Bihar. We offer reliable and professional car rental services in Patna. We answer: how much does car rental cost in Patna, which is the cheapest car rental in Patna, affordable car rental Patna with driver, and budget friendly outstation cabs Patna.</p>
 </div>
 
 
@@ -1932,7 +1726,7 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
       </div>
       <div>
         <div class="wa-p-name">Ashu Car Rental Service</div>
-        <div class="wa-p-status"><span class="wa-p-dot"></span>Online · replies in minutes</div>
+        <div class="wa-p-status"><span class="wa-p-dot"></span>ऑनलाइन · मिनटों में जवाब</div>
       </div>
       <button class="wa-close" onclick="waToggle()" aria-label="Close">×</button>
     </div>
@@ -1940,7 +1734,7 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
       <div id="wa-typing" class="wa-typing"><span></span><span></span><span></span></div>
       <div id="wa-msg" style="display:none">
         <div class="wa-bubble">
-          <div class="wa-bubble-txt">Hi there 👋 Looking for a reliable car in Patna?</div>
+          <div class="wa-bubble-txt">नमस्ते 👋 पटना में भरोसेमंद कार चाहिए?</div>
           <div class="wa-bubble-time" id="wa-time"></div>
         </div>
       </div>
@@ -1957,7 +1751,7 @@ footer { background:var(--coal);padding:3rem 2.5rem 1.5rem;border-top:1px solid 
   <button id="wa-trigger" onclick="waToggle()" aria-label="Book on WhatsApp">
     <span class="wa-notif">1</span>
     <svg viewBox="0 0 24 24" fill="white" width="22" height="22" style="position:relative;z-index:1"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-    <span class="wa-trig-label">Book a Car</span>
+    <span class="wa-trig-label">गाड़ी बुक करें</span>
   </button>
 </div>
 
